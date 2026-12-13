@@ -1,0 +1,2757 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SKD CPNS 2026 — Materi, Latihan (1–10) &amp; Tryout CAT</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@1,700;1,800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --surface: #ffffff;
+      --surface-2: #f1f5f9;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --accent: #2563eb;
+      --twk: #2563eb;
+      --twk-bg: #eff6ff;
+      --tiu: #059669;
+      --tiu-bg: #ecfdf5;
+      --tkp: #d97706;
+      --tkp-bg: #fffbeb;
+      --strat: #4f46e5;
+      --strat-bg: #eef2ff;
+      --hots: #7c3aed;
+      --hots-bg: #f5f3ff;
+      --danger: #dc2626;
+      --danger-bg: #fef2f2;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --radius: 14px;
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-2: #1e293b;
+      --text: #f1f5f9;
+      --text-muted: #94a3b8;
+      --border: #1f2937;
+      --twk: #60a5fa;
+      --twk-bg: rgba(37, 99, 235, 0.14);
+      --tiu: #34d399;
+      --tiu-bg: rgba(5, 150, 105, 0.14);
+      --tkp: #fbbf24;
+      --tkp-bg: rgba(217, 119, 6, 0.14);
+      --strat: #818cf8;
+      --strat-bg: rgba(79, 70, 229, 0.14);
+      --hots: #a78bfa;
+      --hots-bg: rgba(124, 58, 237, 0.14);
+      --danger: #f87171;
+      --danger-bg: rgba(220, 38, 38, 0.14);
+      --shadow: 0 1px 3px rgba(0, 0, 0, 0.4);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding-bottom: 64px;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .container { max-width: 1100px; margin: 0 auto; padding: 20px 16px; }
+
+    /* Top Header */
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+    }
+    .hero-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--strat-bg);
+      color: var(--strat);
+      margin-bottom: 8px;
+    }
+    h1 {
+      font-size: clamp(1.3rem, 2.4vw, 1.8rem);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      margin-bottom: 4px;
+    }
+    .subtitle { color: var(--text-muted); font-size: 0.93rem; }
+    .brand-jadocix {
+      font-family: 'Montserrat', sans-serif;
+      font-style: italic;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+    }
+
+    .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      padding: 8px 13px;
+      border-radius: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.1s ease, border-color 0.15s ease, background 0.15s ease;
+    }
+    .btn:hover { border-color: var(--accent); }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+    .btn-primary:hover { opacity: 0.92; }
+    .btn-success {
+      background: var(--tiu);
+      color: #fff;
+      border-color: var(--tiu);
+    }
+    .btn-danger {
+      background: var(--danger);
+      color: #fff;
+      border-color: var(--danger);
+    }
+
+    /* Main Menu Switcher (Materi vs Soal) */
+    .main-nav {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 16px;
+      background: var(--surface);
+      padding: 8px;
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .main-tab {
+      flex: 1;
+      padding: 12px 16px;
+      border-radius: 10px;
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: all 0.15s ease;
+    }
+    .main-tab:hover { background: var(--surface-2); color: var(--text); }
+    .main-tab.active {
+      background: var(--text);
+      color: var(--bg);
+    }
+
+    /* Stats strip */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .stat-box {
+      background: var(--surface-2);
+      border-radius: 10px;
+      padding: 11px 14px;
+      border: 1px solid var(--border);
+    }
+    .stat-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: var(--text-muted); font-weight: 700; }
+    .stat-val { font-size: 1.1rem; font-weight: 800; margin-top: 2px; }
+    .stat-sub { font-size: 12px; color: var(--text-muted); }
+
+    /* Progress bar */
+    .progress-wrap {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .progress-bar {
+      flex: 1;
+      min-width: 180px;
+      height: 8px;
+      background: var(--surface-2);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    .progress-fill { height: 100%; width: 0%; background: linear-gradient(90deg, var(--twk), var(--tiu)); transition: width 0.25s ease; }
+    .progress-text { font-size: 12.5px; font-weight: 600; color: var(--text-muted); }
+
+    /* Sticky Sub-Toolbar inside Materi */
+    .toolbar {
+      position: sticky;
+      top: 10px;
+      z-index: 20;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 10px 12px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .tabs { display: flex; gap: 6px; flex-wrap: wrap; }
+    .tab {
+      border: 1px solid transparent;
+      background: transparent;
+      color: var(--text-muted);
+      padding: 7px 12px;
+      border-radius: 9px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .tab:hover { background: var(--surface-2); color: var(--text); }
+    .tab.active { background: var(--accent); color: #fff; }
+    .search-box { flex: 1; min-width: 200px; max-width: 300px; }
+    .search-box input {
+      width: 100%;
+      padding: 8px 12px;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 13px;
+      outline: none;
+    }
+    .search-box input:focus { border-color: var(--accent); }
+
+    /* Sections & Cards */
+    .section { margin-bottom: 26px; }
+    .section-header { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 12px; padding: 0 4px; }
+    .section-title { display: flex; align-items: center; gap: 10px; font-size: 1.15rem; font-weight: 800; flex-wrap: wrap; }
+    .pill { font-size: 12px; font-weight: 700; padding: 3px 10px; border-radius: 999px; display: inline-block; }
+    .pill-strat { background: var(--strat-bg); color: var(--strat); }
+    .pill-twk { background: var(--twk-bg); color: var(--twk); }
+    .pill-tiu { background: var(--tiu-bg); color: var(--tiu); }
+    .pill-tkp { background: var(--tkp-bg); color: var(--tkp); }
+    .pill-hots { background: var(--hots-bg); color: var(--hots); }
+    .pill-danger { background: var(--danger-bg); color: var(--danger); }
+
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 14px; }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .card.full { grid-column: 1 / -1; }
+    .card-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 10px; }
+    .card h3 { font-size: 1rem; font-weight: 700; line-height: 1.35; }
+    .check-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      user-select: none;
+      white-space: nowrap;
+      padding: 3px 8px;
+      border-radius: 7px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+    }
+    .check-label input { accent-color: var(--tiu); cursor: pointer; }
+    .card.mastered { border-color: var(--tiu); }
+
+    ul, ol { padding-left: 18px; font-size: 0.92rem; }
+    li { margin-bottom: 6px; }
+    li:last-child { margin-bottom: 0; }
+
+    .trick {
+      background: var(--surface-2);
+      border-left: 3px solid var(--accent);
+      padding: 10px 12px;
+      border-radius: 0 8px 8px 0;
+      font-size: 0.88rem;
+    }
+    .trick.twk { border-left-color: var(--twk); }
+    .trick.tiu { border-left-color: var(--tiu); }
+    .trick.tkp { border-left-color: var(--tkp); }
+    .trick.danger { border-left-color: var(--danger); background: var(--danger-bg); }
+
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.88rem; }
+    th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); }
+    th { font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--text-muted); background: var(--surface-2); }
+
+    code, .formula {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      background: var(--surface-2);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.85em;
+      border: 1px solid var(--border);
+      display: inline-block;
+    }
+
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .chip { font-size: 12.5px; padding: 4px 10px; border-radius: 8px; background: var(--surface-2); border: 1px solid var(--border); font-weight: 600; }
+
+    body.quiz-mode .blur-target { filter: blur(5px); cursor: pointer; transition: filter 0.15s ease; }
+    body.quiz-mode .blur-target:hover, body.quiz-mode .blur-target.revealed { filter: none; }
+
+    /* ========== SOAL / CAT MODE ========== */
+    .mode-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .mode-card {
+      background: var(--surface);
+      border: 2px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      cursor: pointer;
+      transition: border-color 0.15s ease, transform 0.1s ease;
+      box-shadow: var(--shadow);
+    }
+    .mode-card:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .mode-card.active { border-color: var(--accent); background: var(--twk-bg); }
+    .mode-card h2 { font-size: 1.15rem; margin-bottom: 6px; display: flex; align-items: center; gap: 8px; }
+    .mode-card p { font-size: 0.9rem; color: var(--text-muted); }
+
+    .latihan-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+      gap: 12px;
+    }
+    .latihan-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      text-align: left;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+      transition: border-color 0.15s ease, transform 0.1s ease;
+    }
+    .latihan-btn:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .latihan-btn .title { font-weight: 800; font-size: 1rem; margin-bottom: 4px; color: var(--text); }
+    .latihan-btn .meta { font-size: 12px; color: var(--text-muted); }
+    .latihan-btn .score-tag {
+      display: inline-block;
+      margin-top: 8px;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--tiu-bg);
+      color: var(--tiu);
+    }
+
+    /* CAT Runner Layout */
+    .cat-header {
+      position: sticky;
+      top: 10px;
+      z-index: 25;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 12px 16px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .timer-box {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 1.25rem;
+      font-weight: 800;
+      padding: 6px 14px;
+      border-radius: 10px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+    }
+    .timer-box.warn { background: var(--danger-bg); color: var(--danger); border-color: var(--danger); }
+
+    .cat-layout {
+      display: grid;
+      grid-template-columns: 1fr 290px;
+      gap: 16px;
+      align-items: start;
+    }
+    @media (max-width: 860px) {
+      .cat-layout { grid-template-columns: 1fr; }
+    }
+
+    .question-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+    .q-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .q-text {
+      font-size: 1rem;
+      line-height: 1.65;
+      margin-bottom: 16px;
+      white-space: pre-line;
+    }
+    .q-svg-wrap {
+      margin: 12px 0 16px;
+      padding: 12px;
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      display: flex;
+      justify-content: center;
+      overflow-x: auto;
+    }
+    .opt-btn {
+      width: 100%;
+      text-align: left;
+      padding: 12px 14px;
+      margin-bottom: 8px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 0.94rem;
+      cursor: pointer;
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      transition: border-color 0.12s ease, background 0.12s ease;
+    }
+    .opt-btn:hover { border-color: var(--accent); }
+    .opt-btn.selected {
+      background: var(--twk-bg);
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    .opt-letter {
+      min-width: 26px;
+      height: 26px;
+      border-radius: 7px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 13px;
+    }
+    .opt-btn.selected .opt-letter {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .q-nav-actions {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      margin-top: 18px;
+      flex-wrap: wrap;
+    }
+
+    .nav-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow);
+      position: sticky;
+      top: 84px;
+    }
+    .nav-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 6px;
+      max-height: 380px;
+      overflow-y: auto;
+      margin: 12px 0;
+      padding-right: 4px;
+    }
+    .num-btn {
+      padding: 7px 4px;
+      border-radius: 7px;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: var(--text);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .num-btn.current { outline: 2px solid var(--accent); }
+    .num-btn.answered { background: var(--tiu); color: #fff; border-color: var(--tiu); }
+    .num-btn.flagged { background: var(--tkp); color: #fff; border-color: var(--tkp); }
+
+    /* Result & Pembahasan */
+    .result-banner {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+    .score-cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 12px;
+      margin: 16px 0;
+    }
+    .score-card {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .review-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 18px;
+      margin-bottom: 12px;
+      box-shadow: var(--shadow);
+    }
+    .review-item.correct { border-left: 4px solid var(--tiu); }
+    .review-item.wrong { border-left: 4px solid var(--danger); }
+    .review-item.tkp-rev { border-left: 4px solid var(--tkp); }
+    .pembahasan-box {
+      margin-top: 10px;
+      padding: 12px;
+      border-radius: 10px;
+      background: var(--surface-2);
+      font-size: 0.9rem;
+    }
+
+    .hidden { display: none !important; }
+    .empty-state { text-align: center; padding: 40px 20px; color: var(--text-muted); background: var(--surface); border: 1px dashed var(--border); border-radius: var(--radius); }
+
+    /* Mobile Responsiveness (HP) */
+    html, body { overflow-x: hidden; }
+    .q-svg-wrap svg, .opt-btn svg { max-width: 100%; height: auto; }
+    .table-wrap { -webkit-overflow-scrolling: touch; }
+    code, .formula { max-width: 100%; word-break: break-word; }
+
+    @media (max-width: 640px) {
+      .container { padding: 12px 10px; }
+      .hero { padding: 16px 14px; }
+      .actions { width: 100%; }
+      .actions .btn { flex: 1; justify-content: center; font-size: 12px; padding: 8px 8px; }
+      .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+      .stat-val { font-size: 1rem; }
+      .main-nav { gap: 6px; padding: 6px; }
+      .main-tab { font-size: 13px; padding: 10px 8px; }
+      .toolbar { position: static; padding: 10px; }
+      .search-box { max-width: 100%; min-width: 0; width: 100%; }
+      .grid, .mode-cards, .latihan-grid, .score-cards { grid-template-columns: 1fr; }
+      .card, .question-card, .review-item, .result-banner { padding: 14px; }
+      .cat-header { position: static; padding: 12px; }
+      .timer-box { font-size: 1.05rem; padding: 5px 10px; }
+      .nav-panel { position: static; }
+      .nav-grid { grid-template-columns: repeat(6, 1fr); max-height: 240px; }
+      .opt-btn { padding: 10px 12px; font-size: 0.9rem; }
+      .q-nav-actions .btn { flex: 1; justify-content: center; }
+    }
+
+    @media print {
+      .toolbar, .actions, .check-label, .progress-wrap, .main-nav { display: none !important; }
+      body { background: #fff; color: #000; padding: 0; }
+      .card, .hero { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- HERO -->
+    <header class="hero">
+      <div class="hero-top">
+        <div>
+          <span class="badge">KepmenPANRB No. 674 Tahun 2026</span>
+          <h1>Portal Belajar SKD CPNS 2026</h1>
+          <p class="subtitle">Copyright © 2026 <span class="brand-jadocix">JADOCIX</span></p>
+        </div>
+        <div class="actions">
+          <button class="btn" id="quizToggle" title="Sembunyikan kata kunci di menu Materi">🧠 Mode Hafalan</button>
+          <button class="btn" id="themeToggle" title="Ubah tema terang/gelap">🌙 Mode Gelap</button>
+          <button class="btn" onclick="window.print()" title="Cetak atau simpan PDF">🖨️ Cetak</button>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="stat-box">
+          <div class="stat-label">Format Tryout SKD</div>
+          <div class="stat-val">110 Soal • 100 Menit</div>
+          <div class="stat-sub">Netra (khusus): 130 Menit</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">TWK (30 Soal)</div>
+          <div class="stat-val" style="color: var(--twk)">PG: 65 <span class="stat-sub">/ 150</span></div>
+          <div class="stat-sub">Benar +5, Salah/Kosong 0</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">TIU (35 Soal)</div>
+          <div class="stat-val" style="color: var(--tiu)">PG: 80 <span class="stat-sub">/ 175</span></div>
+          <div class="stat-sub">Cumlaude/Diaspora: min 85</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-label">TKP (45 Soal)</div>
+          <div class="stat-val" style="color: var(--tkp)">PG: 166 <span class="stat-sub">/ 225</span></div>
+          <div class="stat-sub">Skala opsi 1–5 (Kosong 0)</div>
+        </div>
+      </div>
+
+      <div class="progress-wrap">
+        <span class="progress-text" id="progressText">Progres Kuasai Materi: 0 / 0 topik</span>
+        <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+    </header>
+
+    <!-- MAIN MENU: MATERI vs SOAL -->
+    <nav class="main-nav" role="navigation">
+      <button class="main-tab active" data-main="materi">📚 Materi &amp; Trik Cepat</button>
+      <button class="main-tab" data-main="soal">📝 Soal (Latihan &amp; Tryout CAT)</button>
+    </nav>
+
+    <!-- ==================== VIEW 1: MATERI ==================== -->
+    <div id="viewMateri">
+      <nav class="toolbar">
+        <div class="tabs" role="tablist">
+          <button class="tab active" data-filter="all">Semua Materi</button>
+          <button class="tab" data-filter="strat">Strategi &amp; PG</button>
+          <button class="tab" data-filter="twk">TWK</button>
+          <button class="tab" data-filter="tiu">TIU (Lengkap)</button>
+          <button class="tab" data-filter="tkp">TKP</button>
+        </div>
+        <div class="search-box">
+          <input type="search" id="searchInput" placeholder="Cari materi (suku, geometri, pasal, matriks)..." />
+        </div>
+      </nav>
+
+      <!-- SECTION: STRATEGI -->
+      <section class="section" data-cat="strat">
+        <div class="section-header">
+          <div class="section-title">⏱️ Strategi Pengerjaan &amp; Ambang Batas <span class="pill pill-strat">Wajib Tahu</span></div>
+        </div>
+        <div class="grid">
+          <article class="card" data-topic="strat-waktu">
+            <div class="card-head">
+              <h3>Alokasi Waktu 100 Menit</h3>
+              <label class="check-label"><input type="checkbox" /> Paham</label>
+            </div>
+            <ul>
+              <li><strong>TKP (35 mnt):</strong> ~45 detik/soal. <strong>Wajib isi semua</strong> karena tidak ada nilai 0 jika dijawab.</li>
+              <li><strong>TWK (25 mnt):</strong> ~50 detik/soal. Jika bacaan terlalu panjang &amp; ragu, tandai lalu lewati.</li>
+              <li><strong>TIU (35 mnt):</strong> ~60 detik/soal. Jangan terpaku di 1 soal hitungan/deret lebih dari 1 menit.</li>
+              <li><strong>Sisa 5 mnt:</strong> Cek soal tertanda &amp; pastikan tidak ada nomor yang kosong.</li>
+            </ul>
+            <div class="trick">💡 <strong>Target aman perangkingan SKB:</strong> Jangan cuma kejar PG (311), targetkan skor total <strong>400+</strong>.</div>
+          </article>
+
+          <article class="card" data-topic="strat-pg">
+            <div class="card-head">
+              <h3>Passing Grade Umum vs Khusus</h3>
+              <label class="check-label"><input type="checkbox" /> Paham</label>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Jalur Formasi</th><th>Kumulatif</th><th>Syarat Subtes</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Umum</strong></td><td>Min. 311</td><td>TWK 65, TIU 80, TKP 166</td></tr>
+                  <tr><td><strong>Cumlaude &amp; Diaspora</strong></td><td>Min. 311</td><td>TIU min. 85</td></tr>
+                  <tr><td><strong>Disabilitas &amp; Papua</strong></td><td>Min. 286</td><td>TIU min. 60</td></tr>
+                  <tr><td><strong>Olahragawan Berprestasi</strong></td><td colspan="2">Mengikuti nilai terendah peserta di kategori tersebut</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION: TWK -->
+      <section class="section" data-cat="twk">
+        <div class="section-header">
+          <div class="section-title">🇮🇩 TWK — Tes Wawasan Kebangsaan <span class="pill pill-twk">30 Soal • PG 65</span></div>
+        </div>
+        <div class="grid">
+          <article class="card" data-topic="twk-pancasila">
+            <div class="card-head">
+              <h3>Kata Kunci Butir Pancasila (Sila 1–5)</h3>
+              <label class="check-label"><input type="checkbox" /> Hafal</label>
+            </div>
+            <ul>
+              <li><strong>Sila 1:</strong> Iman, taqwa, <span class="blur-target">toleransi beragama, tidak memaksakan agama</span>.</li>
+              <li><strong>Sila 2:</strong> <span class="blur-target">HAM, persamaan derajat, tenggang rasa, anti-diskriminasi</span>.</li>
+              <li><strong>Sila 3:</strong> <span class="blur-target">Persatuan, cinta tanah air, rela berkorban, bangga produk lokal</span>.</li>
+              <li><strong>Sila 4:</strong> <span class="blur-target">Musyawarah mufakat, menghargai pendapat, kepentingan umum</span>.</li>
+              <li><strong>Sila 5:</strong> <span class="blur-target">Gotong royong, keadilan sosial, hemat/tidak boros, kerja keras</span>.</li>
+            </ul>
+            <div class="trick twk">⚡ <strong>Trik:</strong> Fokus ke <em>perilaku inti</em> di soal. Konflik pendapat → Sila 4. Menolong korban bencana lintas suku → Sila 2.</div>
+          </article>
+
+          <article class="card" data-topic="twk-uud">
+            <div class="card-head">
+              <h3>Pasal Langganan UUD 1945</h3>
+              <label class="check-label"><input type="checkbox" /> Hafal</label>
+            </div>
+            <ul>
+              <li><strong>Pasal 1(3):</strong> <span class="blur-target">Indonesia adalah negara hukum</span>.</li>
+              <li><strong>Pasal 27(1–3):</strong> <span class="blur-target">Kesamaan hukum, pekerjaan layak, bela negara</span>.</li>
+              <li><strong>Pasal 28A–J:</strong> <span class="blur-target">Hak Asasi Manusia (HAM)</span>.</li>
+              <li><strong>Pasal 29 &amp; 30:</strong> <span class="blur-target">29 Agama • 30 Pertahanan &amp; Keamanan</span>.</li>
+              <li><strong>Pasal 31 &amp; 32:</strong> <span class="blur-target">31 Pendidikan (20% APBN) • 32 Kebudayaan</span>.</li>
+              <li><strong>Pasal 33 &amp; 34:</strong> <span class="blur-target">33 Ekonomi &amp; SDA • 34 Fakir miskin &amp; Jamsos</span>.</li>
+            </ul>
+            <div class="trick twk">🧠 <strong>Ingat:</strong> Amandemen UUD 1945 dilakukan <strong>4 kali</strong> (1999, 2000, 2001, 2002).</div>
+          </article>
+
+          <article class="card" data-topic="twk-beda">
+            <div class="card-head">
+              <h3>Nasionalisme vs Bela Negara vs Integritas</h3>
+              <label class="check-label"><input type="checkbox" /> Paham</label>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Aspek</th><th>Fokus Utama</th><th>Contoh Kasus</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Nasionalisme</strong></td><td class="blur-target">Cinta &amp; bangga terhadap bangsa</td><td>Pakai produk UMKM, jaga persatuan</td></tr>
+                  <tr><td><strong>Bela Negara</strong></td><td class="blur-target">Jaga kedaulatan dari ancaman</td><td>Lawan hoaks, narkoba, siber, separatis</td></tr>
+                  <tr><td><strong>Integritas</strong></td><td class="blur-target">Jujur, konsisten, anti-korupsi</td><td>Tolak gratifikasi, disiplin, lapor pelanggaran</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+
+          <article class="card" data-topic="twk-bindo">
+            <div class="card-head">
+              <h3>Bahasa Indonesia (EYD V)</h3>
+              <label class="check-label"><input type="checkbox" /> Paham</label>
+            </div>
+            <ul>
+              <li><strong>Kalimat Efektif:</strong> Punya <strong>S + P jelas</strong>, tidak pleonasme (hindari <em>"agar supaya", "para hadirin-hadirin"</em>), imbuhan sejajar (paralel), dan logis.</li>
+              <li><strong>Ide Pokok:</strong> Cek kalimat pertama (<em>deduktif</em>) atau terakhir (<em>induktif</em>). Coret opsi yang terlalu sempit/luas.</li>
+              <li><strong>Penulisan "di":</strong> Tempat = <strong>dipisah</strong> (<code>di kantor</code>); Kata kerja pasif = <strong>digabung</strong> (<code>diketik</code>).</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION: TIU -->
+      <section class="section" data-cat="tiu">
+        <div class="section-header">
+          <div class="section-title">🧮 TIU — Tes Intelegensia Umum (Mendalam) <span class="pill pill-tiu">35 Soal • PG 80</span></div>
+        </div>
+        <div class="grid">
+          <article class="card" data-topic="tiu-verbal">
+            <div class="card-head">
+              <h3>1. Verbal: Analogi, Silogisme, Argumen vs Fakta</h3>
+              <label class="check-label"><input type="checkbox" /> Paham</label>
+            </div>
+            <ul>
+              <li><strong>Analogi Kata &amp; Kalimat:</strong> Buat kalimat hubung spesifik + cek arah. Bisa berupa padanan kata atau kalimat setara.</li>
+              <li><strong>Silogisme:</strong> Ponens (<span class="formula">P→Q, P ⇒ Q</span>), Tollens (<span class="formula">P→Q, ~Q ⇒ ~P</span>), Rantai (<span class="formula">P→Q, Q→R ⇒ P→R</span>), Negasi "Semua A adalah B" = <span class="blur-target">Ada A bukan B</span>.</li>
+              <li><strong>Argumen vs Fakta (Terbaru!):</strong> Uji apakah fakta di lapangan <span class="blur-target">memperkuat, memperlemah, atau tidak berkaitan</span> dengan Argumen 1 / Argumen 2.</li>
+              <li><strong>Analitis:</strong> Gambar sketsa garis/ruang/meja bundar (termasuk kursi kosong), mulai dari syarat paling pasti.</li>
+            </ul>
+            <div class="trick danger">⚠️ <strong>Pantangan Silogisme:</strong> Jangan menambah informasi baru di luar premis!</div>
+          </article>
+
+          <article class="card" data-topic="tiu-pecahan">
+            <div class="card-head">
+              <h3>2. Estimasi Cepat, Operasi Setara &amp; Pecahan</h3>
+              <label class="check-label"><input type="checkbox" /> Hafal</label>
+            </div>
+            <div class="chips">
+              <span class="chip">1/2 = <span class="blur-target">50%</span></span>
+              <span class="chip">1/3 = <span class="blur-target">33,33%</span></span>
+              <span class="chip">1/4 = <span class="blur-target">25%</span></span>
+              <span class="chip">1/5 = <span class="blur-target">20%</span></span>
+              <span class="chip">1/6 = <span class="blur-target">16,67%</span></span>
+              <span class="chip">1/8 = <span class="blur-target">12,5%</span></span>
+              <span class="chip">3/8 = <span class="blur-target">37,5%</span></span>
+              <span class="chip">1/9 = <span class="blur-target">11,11%</span></span>
+            </div>
+            <ul>
+              <li><strong>Estimasi Cepat:</strong> Bulatkan angka ke kelipatan terdekat, misal <code>(803 × 69)/23 ≈ 800 × 3 = 2.400</code>.</li>
+              <li><strong>Operasi Setara:</strong> Cek satuan atau kelipatan pembagi (<code>1.584 ÷ 24 = 66 = 11 × 6</code>).</li>
+              <li><strong>Aljabar Wajib:</strong> <span class="formula">a² - b² = (a + b)(a - b)</span> • <span class="formula">(a ± b)² = a² ± 2ab + b²</span>.</li>
+            </ul>
+          </article>
+
+          <article class="card full" data-topic="tiu-barisan">
+            <div class="card-head">
+              <h3>3. Barisan &amp; Deret: Suku ke-n (Uₙ) &amp; Jumlah Suku (Sₙ)</h3>
+              <label class="check-label"><input type="checkbox" /> Hafal</label>
+            </div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Jenis</th><th>Ciri Utama</th><th>Rumus Suku ke-n (Uₙ)</th><th>Rumus Jumlah n Suku (Sₙ)</th></tr></thead>
+                <tbody>
+                  <tr>
+                    <td><strong>Aritmatika</strong></td>
+                    <td>Beda tetap: <span class="formula">b = Uₙ - Uₙ₋₁</span></td>
+                    <td class="blur-target"><span class="formula">Uₙ = a + (n - 1)b</span></td>
+                    <td class="blur-target"><span class="formula">Sₙ = n/2 × (2a + (n-1)b)</span> atau <span class="formula">n/2 × (a + Uₙ)</span></td>
+                  </tr>
+                  <tr>
+                    <td><strong>Geometri</strong></td>
+                    <td>Rasio tetap: <span class="formula">r = Uₙ / Uₙ₋₁</span></td>
+                    <td class="blur-target"><span class="formula">Uₙ = a × rⁿ⁻¹</span></td>
+                    <td class="blur-target"><span class="formula">Sₙ = a(rⁿ - 1)/(r - 1)</span> • Tak hingga: <span class="formula">S∞ = a/(1 - r)</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="trick tiu">⚡ <strong>Trik Suku Tengah:</strong> Untuk aritmatika ganjil, <span class="formula">Uₜ = (a + Uₙ)/2</span> dan <span class="formula">Sₙ = n × Uₜ</span>. Untuk deret pola angka: cek selisih tingkat 1–2, kali/pangkat, atau loncat 1–2 / Fibonacci.</div>
+          </article>
+
+          <article class="card" data-topic="tiu-perbandingan">
+            <div class="card-head">
+              <h3>4. Kecukupan Data (1 &amp; 2), Pola Kotak &amp; Soal Cerita</h3>
+              <label class="check-label"><input type="checkbox" /> Paham</label>
+            </div>
+            <ul>
+              <li><strong>Kecukupan Data (Terbaru!):</strong> Uji Pernyataan (1) saja lalu (2) saja secara terpisah. Jangan langsung menggabungkan keduanya sebelum mengecek kecukupan masing-masing!</li>
+              <li><strong>Pola Bilangan Kotak &amp; Tabel X–Y:</strong> Cari hubungan antar kolom/baris (mis. <code>Y = X² + 5</code> atau operasi silang pada kotak 2×2).</li>
+              <li><strong>P vs Q:</strong> Uji dengan 4 angka: <span class="blur-target">Positif (2), Pecahan (1/2), Nol (0), Negatif (-2)</span>.</li>
+              <li><strong>JoKoWi &amp; Kerja:</strong> <span class="formula">J = K × W</span> • <span class="formula">1/t = 1/t₁ + 1/t₂</span> • <strong>Berbalik Nilai:</strong> <span class="formula">O₁ × H₁ = O₂ × H₂</span>.</li>
+            </ul>
+          </article>
+
+          <article class="card" data-topic="tiu-sosial">
+            <div class="card-head">
+              <h3>5. Aritmatika Sosial (Untung, Diskon, Bunga)</h3>
+              <label class="check-label"><input type="checkbox" /> Hafal</label>
+            </div>
+            <ul>
+              <li><strong>Harga Beli dari HJ:</strong> <span class="formula">HB = 100 / (100 ± %) × HJ</span></li>
+              <li><strong>Diskon Bertingkat:</strong> <span class="blur-target"><span class="formula">D = d₁ + d₂ - (d₁×d₂)/100</span></span></li>
+              <li><strong>Bunga Tunggal:</strong> <span class="formula">B = M × % × (Bulan/12)</span> • <strong>Bruto = Neto + Tara</strong>.</li>
+            </ul>
+          </article>
+
+          <article class="card" data-topic="tiu-peluang">
+            <div class="card-head">
+              <h3>6. Himpunan (Venn) &amp; Peluang / Kombinatorika</h3>
+              <label class="check-label"><input type="checkbox" /> Paham</label>
+            </div>
+            <ul>
+              <li><strong>Himpunan:</strong> <span class="formula">Total = A + B - (A∩B) + Tidak Keduanya</span>.</li>
+              <li><strong>Permutasi (urutan penting):</strong> <span class="formula">n!/(n-r)!</span> • <strong>Kombinasi (bebas):</strong> <span class="formula">n!/(r!(n-r)!)</span>.</li>
+              <li><strong>Peluang:</strong> <span class="formula">P(A) = n(A)/n(S)</span> • Komplemen: <span class="formula">1 - P(A)</span>.</li>
+            </ul>
+          </article>
+
+          <article class="card" data-topic="tiu-statistika">
+            <div class="card-head">
+              <h3>7. Statistika (Mean, Median, Modus, Gabungan)</h3>
+              <label class="check-label"><input type="checkbox" /> Hafal</label>
+            </div>
+            <ul>
+              <li><strong>Mean:</strong> <span class="formula">Σx / n</span> • <strong>Median:</strong> nilai tengah data urut • <strong>Modus:</strong> paling sering muncul.</li>
+              <li><strong>Rata-rata Gabungan:</strong> <span class="blur-target"><span class="formula">(n₁·x̄₁ + n₂·x̄₂)/(n₁+n₂)</span></span></li>
+            </ul>
+            <div class="trick tiu">⚡ <strong>Jungkat-Jungkit:</strong> Pria 70, Wanita 80, Gabungan 74 → selisih 4 &amp; 6 → perbandingan dibalik <code>Pria:Wanita = 6:4 = 3:2</code>.</div>
+          </article>
+
+          <article class="card full" data-topic="tiu-figural">
+            <div class="card-head">
+              <h3>8. Figural (Analogi, Serial, &amp; Matriks 3×3)</h3>
+              <label class="check-label"><input type="checkbox" /> Paham</label>
+            </div>
+            <div class="chips">
+              <span class="chip"><strong>R</strong>otasi (45°/90°/180°)</span>
+              <span class="chip"><strong>T</strong>ambah/Kurang elemen</span>
+              <span class="chip"><strong>S</strong>hifting / Simetri</span>
+              <span class="chip"><strong>W</strong>arna / Arsiran bergantian</span>
+            </div>
+            <div class="trick tiu">🧩 <strong>Matriks 3×3:</strong> Cek pola per baris/kolom; sering memakai aturan <strong>XOR</strong> (bagian sama hilang, bagian beda muncul).</div>
+          </article>
+        </div>
+      </section>
+
+      <!-- SECTION: TKP -->
+      <section class="section" data-cat="tkp">
+        <div class="section-header">
+          <div class="section-title">🤝 TKP — Tes Karakteristik Pribadi <span class="pill pill-tkp">45 Soal • PG 166</span></div>
+        </div>
+        <div class="grid">
+          <article class="card full" data-topic="tkp-emas">
+            <div class="card-head">
+              <h3>Aturan Emas TKP &amp; Kata Kunci Skor 5</h3>
+              <label class="check-label"><input type="checkbox" /> Hafal</label>
+            </div>
+            <div class="trick tkp">🏆 Pilih tindakan paling <strong>solutif, proaktif, taat SOP, profesional, dan menjaga harmoni</strong>. Coret opsi pasif/emosional/langgar SOP.</div>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Aspek TKP</th><th>Kata Kunci Skor 5</th><th>Jebakan</th></tr></thead>
+                <tbody>
+                  <tr><td><strong>Pelayanan Publik</strong></td><td class="blur-target">Ramah, cepat tanggap, solutif, adil, sesuai SOP</td><td>Dahulukan kenalan</td></tr>
+                  <tr><td><strong>Jejaring Kerja</strong></td><td class="blur-target">Kolaborasi, koordinasi aktif, berbagi ilmu</td><td>Kerja sendiri / tertutup</td></tr>
+                  <tr><td><strong>Sosial Budaya</strong></td><td class="blur-target">Toleran, hormati adat, adaptif, rukun</td><td>Eksklusif / memaksa</td></tr>
+                  <tr><td><strong>TIK</strong></td><td class="blur-target">Antusias belajar sistem baru, efisien, aman data</td><td>Menolak teknologi</td></tr>
+                  <tr><td><strong>Profesionalisme</strong></td><td class="blur-target">Fokus tugas utama, tepat waktu, pisahkan urusan pribadi</td><td>Urusan pribadi di jam kerja</td></tr>
+                  <tr><td><strong>Antiradikalisme</strong></td><td class="blur-target">Tenang, tabayyun, tolak kekerasan, lapor berwenang</td><td>Sebar hoaks / main hakim</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <div class="empty-state hidden" id="emptyState">Tidak ada materi yang cocok dengan pencarianmu.</div>
+    </div>
+
+    <!-- ==================== VIEW 2: SOAL (LATIHAN & TRYOUT) ==================== -->
+    <div id="viewSoal" class="hidden">
+      <!-- Mode Selector (shown when not actively taking a test) -->
+      <div id="soalLobby">
+        <div class="mode-cards">
+          <div class="mode-card active" id="pickLatihan">
+            <h2>🎯 Latihan Terarah (1–10)</h2>
+            <p>15 soal per paket (<strong>5 TWK + 5 TIU + 5 TKP</strong>). Cocok untuk pemanasan &amp; bedah pembahasan cepat.</p>
+          </div>
+          <div class="mode-card" id="pickTryout">
+            <h2>⏱️ Tryout CAT SKD Full (110 Soal)</h2>
+            <p>Simulasi resmi <strong>30 TWK + 35 TIU + 45 TKP</strong> dengan hitung mundur <strong>100 menit</strong>, skor PG, &amp; pembahasan lengkap.</p>
+          </div>
+        </div>
+
+        <!-- Panel Latihan 1-10 -->
+        <div id="panelLatihan">
+          <div class="section-header">
+            <div class="section-title">Pilih Paket Latihan <span class="pill pill-strat">10 Paket • 15 Soal/Paket</span></div>
+          </div>
+          <div class="latihan-grid" id="latihanGrid"></div>
+        </div>
+
+        <!-- Panel Tryout 1-5 -->
+        <div id="panelTryout" class="hidden">
+          <div class="section-header">
+            <div class="section-title">Pilih Paket Tryout CAT SKD <span class="pill pill-hots">5 Paket • 110 Soal • 100 Menit</span></div>
+          </div>
+          <div class="latihan-grid" id="tryoutGrid" style="margin-bottom: 16px;"></div>
+          <div class="card">
+            <h3>Ketentuan Simulasi Tryout CAT SKD 2026</h3>
+            <ul>
+              <li><strong>Komposisi Resmi:</strong> No. 1–30 TWK (PG 65), No. 31–65 TIU (PG 80), No. 66–110 TKP (PG 166).</li>
+              <li><strong>Waktu:</strong> 100 menit hitung mundur otomatis. Jika waktu habis, jawaban otomatis dikumpulkan.</li>
+              <li><strong>Variasi Paket 1–5:</strong> Setiap paket memiliki kombinasi soal HOTS, hitungan numerik dinamis, serta variasi figural yang berbeda agar tidak monoton.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Active CAT Runner -->
+      <div id="catRunner" class="hidden">
+        <div class="cat-header">
+          <div>
+            <strong id="catTitle" style="font-size:1.05rem;">Latihan 1</strong>
+            <div class="stat-sub" id="catSub">15 Soal • Tanpa Batas Waktu</div>
+          </div>
+          <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+            <div class="timer-box hidden" id="timerBox">100:00</div>
+            <button class="btn btn-danger" id="exitCatBtn">✕ Keluar</button>
+            <button class="btn btn-success" id="submitCatBtn">✓ Selesai &amp; Nilai</button>
+          </div>
+        </div>
+
+        <div class="cat-layout">
+          <div class="question-card">
+            <div class="q-meta">
+              <div style="display:flex; gap:8px; align-items:center;">
+                <span class="pill" id="qBadge">TWK</span>
+                <strong id="qNumLabel">Soal 1 / 15</strong>
+              </div>
+              <button class="btn" id="flagBtn">🚩 Tandai Ragu-ragu</button>
+            </div>
+            <div class="q-text" id="qText"></div>
+            <div class="q-svg-wrap hidden" id="qSvgWrap"></div>
+            <div id="qOptions"></div>
+            <div class="q-nav-actions">
+              <button class="btn" id="prevQBtn">← Sebelumnya</button>
+              <button class="btn btn-primary" id="nextQBtn">Selanjutnya →</button>
+            </div>
+          </div>
+
+          <aside class="nav-panel">
+            <div style="display:flex; justify-content:space-between; align-items:center;">
+              <strong>Navigasi Soal</strong>
+              <span class="stat-sub" id="answeredCount">0/15 dijawab</span>
+            </div>
+            <div class="nav-grid" id="navGrid"></div>
+            <div style="font-size:11.5px; color:var(--text-muted); display:flex; gap:10px; flex-wrap:wrap;">
+              <span>🟩 Dijawab</span>
+              <span>🟨 Ragu</span>
+              <span>⬜ Kosong</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <!-- Result & Pembahasan View -->
+      <div id="catResult" class="hidden">
+        <div class="result-banner">
+          <div style="display:flex; justify-content:space-between; align-items:flex-start; gap:12px; flex-wrap:wrap;">
+            <div>
+              <span class="badge" id="resModeBadge">Hasil Latihan</span>
+              <h2 id="resTitle" style="font-size:1.4rem;">Hasil Pengerjaan</h2>
+              <p class="subtitle" id="resTimeInfo"></p>
+            </div>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button class="btn" id="backToLobbyBtn">← Kembali ke Daftar Soal</button>
+              <button class="btn btn-primary" id="retryBtn">↻ Ulangi Paket Ini</button>
+            </div>
+          </div>
+
+          <div class="score-cards" id="scoreCards"></div>
+          <div id="resVerdict"></div>
+        </div>
+
+        <div class="toolbar" style="position:static;">
+          <div class="tabs" id="reviewTabs">
+            <button class="tab active" data-rev="all">Semua Pembahasan</button>
+            <button class="tab" data-rev="TWK">TWK</button>
+            <button class="tab" data-rev="TIU">TIU</button>
+            <button class="tab" data-rev="TKP">TKP</button>
+            <button class="tab" data-rev="wrong">Salah / Belum Optimal</button>
+          </div>
+        </div>
+
+        <div id="reviewList"></div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. UI NAVIGATION, THEME, MATERI PROGRESS & SEARCH
+    // =========================================================================
+    const mainTabs = document.querySelectorAll('.main-tab');
+    const viewMateri = document.getElementById('viewMateri');
+    const viewSoal = document.getElementById('viewSoal');
+
+    mainTabs.forEach(btn => {
+      btn.addEventListener('click', () => {
+        mainTabs.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const target = btn.dataset.main;
+        viewMateri.classList.toggle('hidden', target !== 'materi');
+        viewSoal.classList.toggle('hidden', target !== 'soal');
+      });
+    });
+
+    // Theme
+    const themeToggle = document.getElementById('themeToggle');
+    const savedTheme = localStorage.getItem('skd_theme') || 'light';
+    if (savedTheme === 'dark') {
+      document.documentElement.setAttribute('data-theme', 'dark');
+      themeToggle.textContent = '☀️ Mode Terang';
+    }
+    themeToggle.addEventListener('click', () => {
+      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      document.documentElement.setAttribute('data-theme', isDark ? 'light' : 'dark');
+      localStorage.setItem('skd_theme', isDark ? 'light' : 'dark');
+      themeToggle.textContent = isDark ? '🌙 Mode Gelap' : '☀️ Mode Terang';
+    });
+
+    // Quiz / Blur mode
+    const quizToggle = document.getElementById('quizToggle');
+    quizToggle.addEventListener('click', () => {
+      document.body.classList.toggle('quiz-mode');
+      const active = document.body.classList.contains('quiz-mode');
+      quizToggle.textContent = active ? '👁️ Tampilkan Semua' : '🧠 Mode Hafalan';
+      document.querySelectorAll('.blur-target').forEach(el => el.classList.remove('revealed'));
+    });
+    document.querySelectorAll('.blur-target').forEach(el => {
+      el.addEventListener('click', () => {
+        if (document.body.classList.contains('quiz-mode')) el.classList.toggle('revealed');
+      });
+    });
+
+    // Materi Progress
+    const progressText = document.getElementById('progressText');
+    const progressFill = document.getElementById('progressFill');
+    const savedProgress = JSON.parse(localStorage.getItem('skd_progress') || '{}');
+    function updateProgress() {
+      const checks = document.querySelectorAll('.check-label input');
+      const checked = Array.from(checks).filter(c => c.checked).length;
+      const total = checks.length;
+      progressText.textContent = `Progres Kuasai Materi: ${checked} / ${total} topik`;
+      progressFill.style.width = total ? `${Math.round((checked / total) * 100)}%` : '0%';
+    }
+    document.querySelectorAll('#viewMateri .card').forEach(card => {
+      const key = card.dataset.topic;
+      const checkbox = card.querySelector('.check-label input');
+      if (!checkbox || !key) return;
+      if (savedProgress[key]) { checkbox.checked = true; card.classList.add('mastered'); }
+      checkbox.addEventListener('change', () => {
+        savedProgress[key] = checkbox.checked;
+        localStorage.setItem('skd_progress', JSON.stringify(savedProgress));
+        card.classList.toggle('mastered', checkbox.checked);
+        updateProgress();
+      });
+    });
+    updateProgress();
+
+    // Materi Filter & Search
+    const tabs = document.querySelectorAll('#viewMateri .tab');
+    const sections = document.querySelectorAll('#viewMateri .section');
+    const searchInput = document.getElementById('searchInput');
+    const emptyState = document.getElementById('emptyState');
+    let activeFilter = 'all';
+
+    function applyFilters() {
+      const q = searchInput.value.trim().toLowerCase();
+      let visibleCount = 0;
+      sections.forEach(sec => {
+        const cat = sec.dataset.cat;
+        const catMatch = activeFilter === 'all' || cat === activeFilter;
+        let secVisible = 0;
+        sec.querySelectorAll('.card').forEach(card => {
+          const textMatch = !q || card.innerText.toLowerCase().includes(q);
+          const show = catMatch && textMatch;
+          card.classList.toggle('hidden', !show);
+          if (show) { secVisible++; visibleCount++; }
+        });
+        sec.classList.toggle('hidden', secVisible === 0);
+      });
+      emptyState.classList.toggle('hidden', visibleCount > 0);
+    }
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        activeFilter = tab.dataset.filter;
+        applyFilters();
+      });
+    });
+    searchInput.addEventListener('input', applyFilters);
+
+    // =========================================================================
+    // 2. QUESTION BANK & DETERMINISTIC GENERATORS (TWK, TIU, TKP)
+    // =========================================================================
+    function mulberry32(a) {
+      return function() {
+        let t = a += 0x6D2B79F5;
+        t = Math.imul(t ^ (t >>> 15), t | 1);
+        t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+      };
+    }
+
+    function shuffleWithSeed(arr, seed) {
+      const rng = mulberry32(seed);
+      const copy = arr.slice();
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(rng() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    // --- TWK BANK (35+ soal HOTS kebijakan terapan & EYD paragraf bernomor) ---
+    const TWK_BANK = [
+      {
+        q: "Indonesia menerima kembali benda budaya bersejarah dari luar negeri. Panitia pameran digital ingin hanya menonjolkan keindahan koleksi tanpa membahas sejarah perpindahannya. Penyajian yang paling mencerminkan nasionalisme adalah...",
+        opts: [
+          "Menampilkan keunikan estetika koleksi untuk menarik minat generasi muda.",
+          "Menyoroti keberhasilan diplomasi dalam pemulangan benda budaya tersebut.",
+          "Mengangkat kisah masyarakat tentang hubungan koleksi dengan daerah asal serta sejarahnya.",
+          "Menjelaskan nilai dan riwayat koleksi berdasarkan sumber terpercaya secara ringkas.",
+          "Menjelaskan asal dan fungsi koleksi melalui narasi pameran yang mudah dipahami."
+        ],
+        ans: 2,
+        exp: "Nasionalisme dalam pelestarian budaya menekankan ikatan historis dan identitas masyarakat daerah asal dengan warisan budayanya, bukan sekadar estetika."
+      },
+      {
+        q: "Sebuah SMP negeri menarik iuran wajib karena dana operasional terlambat cair. Siswa kurang mampu dibebaskan sehingga sekolah menilai kebijakan itu sudah adil. Berdasarkan Pasal 31 ayat (2) UUD 1945, kekeliruan penilaian sekolah terletak pada...",
+        opts: [
+          "Penilaian keadilan pendidikan yang hanya didasarkan pada kelancaran kegiatan sekolah.",
+          "Anggapan bahwa kendala anggaran dapat diatasi dengan penyesuaian beban setiap keluarga.",
+          "Pembedaan bantuan berdasarkan kondisi ekonomi yang memengaruhi dukungan bagi siswa.",
+          "Pertimbangan keberlanjutan pembelajaran yang lebih diutamakan daripada efisiensi anggaran.",
+          "Anggapan bahwa pembebasan sebagian siswa telah memenuhi kewajiban pembiayaan pemerintah."
+        ],
+        ans: 4,
+        exp: "Pasal 31 ayat (2) UUD 1945 menegaskan setiap warga negara wajib mengikuti pendidikan dasar dan pemerintah wajib membiayainya — bukan membebankannya kepada keluarga siswa."
+      },
+      {
+        q: "Sebuah pelabuhan menerapkan sistem digital untuk mengelola jadwal kapal, namun penyedia teknologi meminta akses ke seluruh data pergerakan kapal. Keputusan yang paling mencerminkan bela negara adalah...",
+        opts: [
+          "Memperkuat keamanan penyimpanan data pelayaran melalui pencadangan sistem secara berkala.",
+          "Memperketat perjanjian kerahasiaan data dengan pihak penyedia teknologi pelabuhan.",
+          "Mengatur kewenangan akses data secara ketat sesuai kebutuhan operasional pelabuhan saja.",
+          "Mengutamakan penyedia teknologi nasional untuk memperkuat kemandirian pengelolaan pelabuhan.",
+          "Meningkatkan pengawasan operator untuk memastikan kelancaran pelayanan pelayaran."
+        ],
+        ans: 2,
+        exp: "Kedaulatan dan keamanan data strategis nasional dijaga dengan prinsip pembatasan hak akses (least privilege) sesuai kebutuhan operasional agar data vital tidak bocor."
+      },
+      {
+        sub: 'bindo',
+        q: "(1) Pemantauan jalur migrasi satwa liar terus diperketat di koridor ekologis taman nasional. (2) Balai konservasi mengerahkan regu polisi kehutanan untuk memetakan pembukaan lahan. (3) Berdasarkan pantauan kamera jebak, kawanan gajah sumatra bergerak ke arah Selatan perkebunan warga. (4) Hewan tersebut diduga kekurangan pakan alami. (5) Petugas segera memasang pembatas di batas desa.\nKalimat yang tidak efektif karena kesalahan penulisan huruf kapital ditunjukkan oleh nomor...",
+        opts: ["(1)", "(2)", "(3)", "(4)", "(5)"],
+        ans: 2,
+        exp: "Pada kalimat (3), kata arah mata angin ('selatan') yang tidak diikuti nama geografis/wilayah seharusnya ditulis huruf kecil, bukan 'Selatan'."
+      },
+      {
+        q: "Seorang pejabat pengadaan ditawarkan 'dana pelicin' Rp50 juta oleh teman kuliahnya agar memenangkan tender alat kesehatan, dengan alasan barang yang ditawarkan berkualitas tinggi. Sikap yang paling mencerminkan nilai integritas adalah...",
+        opts: [
+          "Menerima diam-diam karena kualitas barang sudah di atas standar.",
+          "Menolak tegas, melaporkan ke unit pengendali gratifikasi/KPK, dan menjalankan tender secara objektif.",
+          "Menolak uangnya namun tetap meloloskan perusahaan teman karena kedekatan emosional.",
+          "Meminta penyerahan lewat pihak ketiga agar tidak terlacak pengawas internal.",
+          "Menunda tender untuk berdiskusi dengan rekan kantor apakah aman diterima."
+        ],
+        ans: 1,
+        exp: "Integritas menuntut kejujuran mutlak, penolakan terhadap suap/gratifikasi, serta keberanian melapor dan menjaga objektivitas proses."
+      },
+      {
+        q: "Di media sosial beredar isu hoaks yang membenturkan dua kelompok masyarakat adat menjelang Pilkada. Seorang ASN memverifikasi kabar tersebut ke kanal resmi pemerintah, lalu membuat konten edukasi anti-hoaks agar masyarakat tetap tenang. Tindakan ASN tersebut mencerminkan nilai...",
+        opts: ["Liberalisme", "Bela Negara non-militer", "Individualisme", "Kedaerahan sempit", "Pragmatisme"],
+        ans: 1,
+        exp: "Menangkal hoaks pemecah belah persatuan bangsa merupakan bentuk Bela Negara di era digital (ancaman non-militer)."
+      },
+      {
+        q: "Warga desa bergotong royong membangun jembatan darurat pascabanjir tanpa memandang perbedaan suku dan agama. Sikap ini paling tepat mencerminkan pengamalan Pancasila sila ke...",
+        opts: ["Pertama", "Kedua", "Ketiga", "Keempat", "Kelima"],
+        ans: 2,
+        exp: "Gotong royong membangun persatuan tanpa memandang perbedaan suku/agama menekankan nilai Persatuan Indonesia (Sila ke-3)."
+      },
+      {
+        q: "Dalam rapat RT, usulan Pak Budi tidak disetujui mayoritas warga. Meskipun kecewa, Pak Budi menerima keputusan rapat dengan lapang dada dan ikut melaksanakannya. Perilaku ini sesuai dengan sila...",
+        opts: ["Ketuhanan Yang Maha Esa", "Kemanusiaan yang Adil dan Beradab", "Persatuan Indonesia", "Kerakyatan yang Dipimpin oleh Hikmat Kebijaksanaan dalam Permusyawaratan/Perwakilan", "Keadilan Sosial bagi Seluruh Rakyat Indonesia"],
+        ans: 3,
+        exp: "Menerima hasil musyawarah mufakat dengan itikad baik dan tanggung jawab merupakan butir utama Sila ke-4."
+      },
+      {
+        q: "Pasal dalam UUD 1945 yang menegaskan bahwa Negara Indonesia adalah negara hukum adalah...",
+        opts: ["Pasal 1 ayat (1)", "Pasal 1 ayat (2)", "Pasal 1 ayat (3)", "Pasal 27 ayat (1)", "Pasal 28D ayat (1)"],
+        ans: 2,
+        exp: "Pasal 1 ayat (3) UUD 1945 hasil amandemen berbunyi: 'Negara Indonesia adalah negara hukum.'"
+      },
+      {
+        q: "Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara. Ketentuan ini diatur secara eksplisit dalam UUD 1945...",
+        opts: ["Pasal 27 ayat (1)", "Pasal 27 ayat (2)", "Pasal 27 ayat (3)", "Pasal 30 ayat (1)", "Pasal 31 ayat (1)"],
+        ans: 2,
+        exp: "Pasal 27 ayat (3) UUD 1945 mengatur hak dan kewajiban warga negara dalam upaya pembelaan negara (sedangkan Pasal 30 ayat (1) tentang pertahanan dan keamanan negara)."
+      },
+      {
+        q: "Pemerintah memprioritaskan anggaran pendidikan sekurang-kurangnya 20% dari APBN dan APBD. Hal ini merupakan amanat UUD 1945...",
+        opts: ["Pasal 30 ayat (2)", "Pasal 31 ayat (4)", "Pasal 32 ayat (1)", "Pasal 33 ayat (3)", "Pasal 34 ayat (1)"],
+        ans: 1,
+        exp: "Pasal 31 ayat (4) UUD 1945 mewajibkan negara memprioritaskan anggaran pendidikan minimal 20% dari APBN dan APBD."
+      },
+      {
+        q: "Bumi dan air dan kekayaan alam yang terkandung di dalamnya dikuasai oleh negara dan dipergunakan untuk sebesar-besar kemakmuran rakyat. Bunyi tersebut terdapat pada...",
+        opts: ["Pasal 31 ayat (3)", "Pasal 32 ayat (2)", "Pasal 33 ayat (2)", "Pasal 33 ayat (3)", "Pasal 34 ayat (2)"],
+        ans: 3,
+        exp: "Pasal 33 ayat (3) UUD 1945 merupakan landasan konstitusional pengelolaan sumber daya alam untuk kemakmuran rakyat."
+      },
+      {
+        q: "Amandemen UUD 1945 dilakukan oleh MPR sebanyak empat kali pada tahun...",
+        opts: ["1998, 1999, 2000, 2001", "1999, 2000, 2001, 2002", "1999, 2001, 2002, 2003", "2000, 2001, 2002, 2003", "1998, 2000, 2001, 2002"],
+        ans: 1,
+        exp: "Amandemen UUD 1945 berlangsung empat tahap berturut-turut pada Sidang MPR tahun 1999, 2000, 2001, dan 2002."
+      },
+      {
+        q: "Manakah kalimat berikut yang paling efektif sesuai kaidah EYD V?",
+        opts: [
+          "Para hadirin-hadirin dimohon berdiri sejenak.",
+          "Agar supaya acara berjalan lancar, semua peserta harap tenang.",
+          "Bagi yang merasa kehilangan kunci motor harap mengambilnya di pos satpam.",
+          "Peserta yang terlambat tidak diperkenankan masuk ke ruang ujian.",
+          "Di kantor itu bekerja sangat keras sekali setiap hari."
+        ],
+        ans: 3,
+        exp: "Opsi D memiliki subjek dan predikat jelas, tidak pleonasme (hadirin-hadirin, agar supaya, sangat keras sekali), serta tidak diawali preposisi 'bagi' pada subjek."
+      },
+      {
+        q: "Penulisan kata depan dan imbuhan yang tepat menurut EYD V terdapat pada kalimat...",
+        opts: [
+          "Surat itu sudah di tandatangani oleh kepala dinas.",
+          "Semua berkas disimpan didalam laci meja kerja.",
+          "Dokumen tersebut telah diketik dan diletakkan di atas meja.",
+          "Ia pergi kesekolah bersama adiknya di pagi hari.",
+          "Buku panduan itu di bagikan kepada peserta seminar."
+        ],
+        ans: 2,
+        exp: "'diketik' dan 'diletakkan' adalah kata kerja pasif (digabung), sedangkan 'di atas' menunjukkan tempat/posisi (dipisah)."
+      },
+      {
+        q: "Seorang mahasiswa Indonesia di luar negeri aktif memperkenalkan batik dan kuliner Nusantara di kampusnya serta selalu membela nama baik Indonesia di forum internasional. Sikap tersebut paling tepat dikategorikan sebagai...",
+        opts: ["Chauvinisme", "Nasionalisme", "Etnosentrisme", "Kosmpolitanisme", "Eksklusivisme"],
+        ans: 1,
+        exp: "Rasa cinta dan bangga terhadap budaya serta identitas bangsa tanpa merendahkan bangsa lain adalah wujud Nasionalisme (bukan chauvinisme yang berlebihan/merendahkan bangsa lain)."
+      },
+      {
+        q: "Fakir miskin dan anak-anak yang terlantar dipelihara oleh negara. Ketentuan ini tercantum dalam UUD 1945...",
+        opts: ["Pasal 33 ayat (1)", "Pasal 33 ayat (4)", "Pasal 34 ayat (1)", "Pasal 34 ayat (2)", "Pasal 34 ayat (3)"],
+        ans: 2,
+        exp: "Pasal 34 ayat (1) UUD 1945 menegaskan tanggung jawab negara memelihara fakir miskin dan anak terlantar."
+      },
+      {
+        q: "Seorang pegawai negeri selalu datang 15 menit sebelum jam kerja, menyelesaikan target harian tanpa menunda, dan tidak pernah menggunakan fasilitas dinas untuk keperluan keluarga. Nilai integritas yang menonjol adalah...",
+        opts: ["Keberanian dan kepedulian", "Disiplin dan tanggung jawab", "Kesederhanaan dan kerja keras", "Kemandirian dan keberanian", "Toleransi dan keadilan"],
+        ans: 1,
+        exp: "Datang tepat waktu, menuntaskan target, dan tidak menyalahgunakan fasilitas dinas mencerminkan kedisiplinan dan tanggung jawab."
+      },
+      {
+        q: "Semboyan 'Bhinneka Tunggal Ika' pertama kali ditemukan dalam kitab...",
+        opts: ["Negarakertagama karangan Mpu Prapanca", "Sutasoma karangan Mpu Tantular", "Pararaton karangan Mpu Sedah", "Arjunawiwaha karangan Mpu Kanwa", "Bharatayuddha karangan Mpu Panuluh"],
+        ans: 1,
+        exp: "Bhinneka Tunggal Ika berasal dari Kitab Sutasoma karya Mpu Tantular pada masa Kerajaan Majapahit."
+      },
+      {
+        q: "Pemberian bantuan sosial kepada masyarakat terdampak PHK secara merata dan tepat sasaran tanpa pilih kasih mencerminkan pengamalan Pancasila sila ke...",
+        opts: ["Satu", "Dua", "Tiga", "Empat", "Lima"],
+        ans: 4,
+        exp: "Pemerataan kesejahteraan dan keadilan bagi seluruh rakyat merupakan inti Sila ke-5: Keadilan Sosial bagi Seluruh Rakyat Indonesia."
+      },
+      {
+        q: "Seseorang yang menghormati tetangganya saat menjalankan ibadah hari raya dengan menjaga ketenangan lingkungan sekitar telah mengamalkan sila...",
+        opts: ["Pertama", "Kedua", "Ketiga", "Keempat", "Kelima"],
+        ans: 0,
+        exp: "Toleransi dan saling menghormati kebebasan beribadah antarumat beragama merupakan pengamalan Sila ke-1."
+      },
+      {
+        q: "Ancaman terhadap keutuhan NKRI di era modern yang berasal dari serangan peretasan data instansi pemerintah termasuk kategori ancaman...",
+        opts: ["Militer tradisional", "Non-militer berdimensi siber", "Agresi wilayah", "Spionase fisik", "Sabotase perbatasan"],
+        ans: 1,
+        exp: "Peretasan dan pencurian data digital termasuk ancaman non-militer berdimensi teknologi/siber."
+      },
+      {
+        q: "Dalam sebuah paragraf, kalimat utama terletak di akhir paragraf setelah memaparkan beberapa fakta khusus. Pola pengembangan paragraf tersebut disebut...",
+        opts: ["Deduktif", "Induktif", "Campuran", "Ineratif", "Deskriptif"],
+        ans: 1,
+        exp: "Paragraf induktif dimulai dari hal-hal khusus/fakta lalu ditarik kesimpulan umum (kalimat utama) di akhir paragraf."
+      },
+      {
+        q: "Berikut ini yang merupakan bentuk penyimpangan terhadap nilai Sila ke-2 Pancasila di lingkungan kerja adalah...",
+        opts: [
+          "Menolak usulan rekan kerja secara sopan dalam rapat",
+          "Melakukan perundungan (bullying) terhadap pegawai magang",
+          "Mengkritik kebijakan kantor melalui forum resmi",
+          "Memilih produk dalam negeri saat pengadaan ATK",
+          "Mengajukan cuti tahunan sesuai prosedur"
+        ],
+        ans: 1,
+        exp: "Perundungan (bullying) merendahkan harkat dan martabat manusia, sehingga bertentangan dengan Sila ke-2 (Kemanusiaan yang Adil dan Beradab)."
+      },
+      {
+        q: "Berdasarkan UU No. 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara, salah satu nilai dasar Bela Negara adalah...",
+        opts: [
+          "Mengutamakan kepentingan kelompok di atas negara",
+          "Rela berkorban untuk bangsa dan negara",
+          "Menutup diri dari pergaulan internasional",
+          "Menyerahkan seluruh keamanan kepada warga sipil",
+          "Menghapus keberagaman budaya lokal"
+        ],
+        ans: 1,
+        exp: "Lima nilai dasar Bela Negara: cinta tanah air, sadar berbangsa & bernegara, setia pada Pancasila, rela berkorban untuk bangsa & negara, dan kemampuan awal bela negara."
+      },
+      {
+        q: "Konstitusi Indonesia menegaskan bahwa kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar. Hal ini tercantum dalam...",
+        opts: ["Pasal 1 ayat (1)", "Pasal 1 ayat (2)", "Pasal 2 ayat (1)", "Pasal 3 ayat (1)", "Pasal 4 ayat (1)"],
+        ans: 1,
+        exp: "Pasal 1 ayat (2) UUD 1945 berbunyi: 'Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar.'"
+      },
+      {
+        q: "Ketika melihat rekan kerja mengunggah ujaran kebencian bernuansa SARA di grup internal kantor, sikap ASN yang berintegritas dan menjaga persatuan adalah...",
+        opts: [
+          "Ikut menyebarkan agar ramai dibahas",
+          "Diam saja karena takut menyinggung perasaan rekan",
+          "Mengingatkan secara persuasif bahwa hal tersebut melanggar kode etik ASN dan dapat memecah persatuan",
+          "Membalas dengan ujaran kebencian serupa",
+          "Keluar dari grup tanpa memberi tahu siapa pun"
+        ],
+        ans: 2,
+        exp: "Mengingatkan secara bijak dan tegas menjaga etika ASN sekaligus mencegah perpecahan SARA."
+      },
+      {
+        q: "Penggunaan kata serapan yang baku menurut KBBI dan EYD V adalah...",
+        opts: ["Aktifitas, ijasah, analisa", "Aktivitas, ijazah, analisis", "Aktivitas, ijasah, analisa", "Aktifitas, ijazah, analisis", "Aktipitas, ijazah, analisa"],
+        ans: 1,
+        exp: "Bentuk baku sesuai KBBI adalah: aktivitas (bukan aktifitas), ijazah (bukan ijasah), dan analisis (bukan analisa)."
+      },
+      {
+        q: "Pembukaan UUD 1945 terdiri atas 4 alinea. Alinea yang memuat dasar negara Pancasila secara yuridis konstitusional adalah alinea ke...",
+        opts: ["Pertama", "Kedua", "Ketiga", "Keempat", "Semua alinea"],
+        ans: 3,
+        exp: "Alinea ke-4 Pembukaan UUD 1945 memuat tujuan negara, bentuk negara, serta rumusan dasar negara Pancasila."
+      },
+      {
+        q: "Seorang dokter ASN rela ditempatkan di daerah terpencil perbatasan negara demi memastikan masyarakat di sana mendapat layanan kesehatan yang layak. Sikap ini mencerminkan...",
+        opts: ["Rela berkorban dan cinta tanah air", "Mencari popularitas", "Kepatuhan pasif", "Kompetisi tidak sehat", "Individualisme"],
+        ans: 0,
+        exp: "Kesediaan bertugas di wilayah 3T/perbatasan demi rakyat merupakan wujud nyata rela berkorban dan cinta tanah air."
+      },
+      {
+        q: "Hak asasi manusia untuk hidup serta mempertahankan hidup dan kehidupannya diatur dalam UUD 1945...",
+        opts: ["Pasal 28A", "Pasal 28B", "Pasal 28C", "Pasal 28D", "Pasal 28E"],
+        ans: 0,
+        exp: "Pasal 28A UUD 1945 menyatakan setiap orang berhak untuk hidup serta berhak mempertahankan hidup dan kehidupannya."
+      },
+      {
+        q: "Manakah penulisan tanda baca yang tepat sesuai EYD V?",
+        opts: [
+          "Ibu membeli apel, jeruk dan mangga.",
+          "Oleh karena itu kita harus waspada.",
+          "Meskipun hujan deras, ia tetap berangkat ke kantor.",
+          "Siapa namamu? tanya petugas loket.",
+          "Acara itu dihadiri oleh Dr. Andi, S.H. M.H."
+        ],
+        ans: 2,
+        exp: "Koma dipakai setelah anak kalimat yang mendahului induk kalimat ('Meskipun hujan deras, ia tetap berangkat ke kantor.')."
+      },
+      {
+        q: "Sumpah Pemuda tanggal 28 Oktober 1928 memiliki makna strategis utama bagi bangsa Indonesia, yaitu...",
+        opts: [
+          "Menyerukan perlawanan bersenjata serentak",
+          "Mengukuhkan persatuan bangsa dalam satu tanah air, satu bangsa, dan satu bahasa Indonesia",
+          "Menetapkan UUD 1945 sebagai konstitusi",
+          "Membubarkan seluruh organisasi kedaerahan secara paksa",
+          "Mengubah sistem ekonomi kolonial menjadi koperasi"
+        ],
+        ans: 1,
+        exp: "Sumpah Pemuda menegaskan tiga ikrar persatuan: bertumpah darah satu, berbangsa satu, dan menjunjung bahasa persatuan, Bahasa Indonesia."
+      },
+      {
+        q: "Dalam konsep NKRI, otonomi daerah diberikan kepada pemerintah daerah dengan tujuan utama...",
+        opts: [
+          "Memisahkan diri dari pemerintahan pusat",
+          "Mempercepat terwujudnya kesejahteraan masyarakat melalui peningkatan pelayanan dan pemberdayaan daerah",
+          "Menghilangkan peran pemerintah pusat di daerah",
+          "Membentuk tentara daerah sendiri",
+          "Mewajibkan bahasa daerah sebagai bahasa nasional"
+        ],
+        ans: 1,
+        exp: "Otonomi daerah bertujuan mendekatkan pelayanan publik dan mempercepat kesejahteraan masyarakat daerah dalam bingkai NKRI."
+      },
+      {
+        q: "Sikap menolak gratifikasi meskipun nilainya kecil dan tidak ada orang lain yang melihat disebut...",
+        opts: ["Kejujuran dan integritas", "Skeptisisme", "Konformitas", "Apatisme", "Oportunisme"],
+        ans: 0,
+        exp: "Tetap berpegang pada prinsip jujur dan menolak gratifikasi walau tidak diawasi adalah inti dari integritas."
+      },
+      {
+        q: "Pasal 29 ayat (2) UUD 1945 menjamin kemerdekaan tiap-tiap penduduk untuk...",
+        opts: [
+          "Mendapatkan pendidikan dasar gratis",
+          "Memeluk agamanya masing-masing dan beribadat menurut agamanya dan kepercayaannya itu",
+          "Mengeluarkan pendapat di muka umum",
+          "Mendapatkan pekerjaan yang layak",
+          "Mengikuti upaya bela negara"
+        ],
+        ans: 1,
+        exp: "Pasal 29 ayat (2) UUD 1945 menjamin kebebasan beragama dan beribadah sesuai agama dan kepercayaan masing-masing."
+      },
+      {
+        q: "Berikut ini yang BUKAN merupakan bagian dari 4 Konsensus Kebangsaan (Pilar Negara) adalah...",
+        opts: ["Pancasila", "UUD NRI Tahun 1945", "NKRI", "Bhinneka Tunggal Ika", "Deklarasi Juanda"],
+        ans: 4,
+        exp: "Empat Konsensus Kebangsaan terdiri atas Pancasila, UUD 1945, NKRI, dan Bhinneka Tunggal Ika."
+      },
+      {
+        q: "Kalimat yang mengandung makna konotatif terdapat pada...",
+        opts: [
+          "Petugas arsip menyimpan dokumen di lemari besi.",
+          "Pejabat tersebut dikenal sebagai tangan kanan pimpinan karena ketelitiannya.",
+          "Rapat koordinasi dimulai pukul 09.00 WIB.",
+          "Peserta membawa kartu ujian dan KTP asli.",
+          "Gedung pelayanan publik itu memiliki tiga lantai."
+        ],
+        ans: 1,
+        exp: "'Tangan kanan' bermakna kiasan (konotatif), yaitu orang kepercayaan."
+      },
+      {
+        q: "Ketika terjadi bencana alam di provinsi lain, ASN di kantor Anda menggalang dana kemanusiaan secara sukarela. Tindakan tersebut paling sesuai dengan sila...",
+        opts: ["Pertama", "Kedua", "Ketiga", "Keempat", "Kelima"],
+        ans: 1,
+        exp: "Kepedulian kemanusiaan dan empati terhadap sesama manusia yang tertimpa musibah mencerminkan Sila ke-2."
+      },
+      {
+        sub: 'bindo',
+        q: "(1) Transformasi digital di sektor pelayanan publik menuntut kesiapan infrastruktur dan sumber daya manusia. (2) Bagi pegawai yang belum terbiasa menggunakan aplikasi baru sering menghadapi kendala teknis di awal penerapan. (3) Oleh karena itu, pelatihan rutin diselenggarakan secara bertahap di setiap unit kerja. (4) Pendampingan langsung juga diberikan kepada loket pelayanan terdepan. (5) Dengan langkah tersebut, transisi sistem berjalan lebih lancar.\nKalimat yang tidak efektif karena tidak memiliki subjek yang jelas ditunjukkan oleh nomor...",
+        opts: ["(1)", "(2)", "(3)", "(4)", "(5)"],
+        ans: 1,
+        exp: "Kalimat (2) diawali preposisi 'Bagi' sehingga 'pegawai...' berubah menjadi keterangan, bukan subjek. Kata 'Bagi' seharusnya dihilangkan."
+      },
+      {
+        sub: 'bindo',
+        q: "(1) Pemerintah daerah berupaya menekan angka stunting melalui program perbaikan gizi keluarga. (2) Posyandu di tingkat desa diaktifkan kembali sebagai pusat pemantauan tumbuh kembang balita. (3) Selain itu, edukasi pola asuh sehat diberikan kepada para calon pengantin. (4) Program tersebut melibatkan kader kesehatan, bidan desa, dan tokoh masyarakat setempat. (5) Sinergi lintas sektor menjadi kunci keberhasilan penurunan stunting.\nGagasan utama paragraf tersebut terdapat pada kalimat nomor...",
+        opts: ["(1)", "(2)", "(3)", "(4)", "(5)"],
+        ans: 0,
+        exp: "Paragraf deduktif: kalimat (1) menyatakan gagasan utama upaya menekan stunting, sedangkan kalimat (2)–(5) menjelaskan rincian pelaksanaannya."
+      },
+      {
+        sub: 'bindo',
+        q: "(1) Arsip kepegawaian daerah kini mulai dialihkan ke dalam format digital agar lebih tahan lama. (2) Namun demikian, proses pemindaian dokumen lama memerlukan ketelitian tinggi. (3) Beberapa berkas bersejarah sudah menguning dan mudah robek apabila tidak ditangani dengan hati-hati. (4) Petugas arsip menggunakan sarung tangan khusus serta alat pemindai beresolusi tinggi. (5) Semua dokumen yang telah dipindai di simpan di server cadangan instansi.\nKesalahan penulisan imbuhan pasif terdapat pada kalimat nomor...",
+        opts: ["(1)", "(2)", "(3)", "(4)", "(5)"],
+        ans: 4,
+        exp: "Pada kalimat (5), 'di simpan' adalah kata kerja pasif sehingga penulisannya harus digabung menjadi 'disimpan'."
+      },
+      {
+        sub: 'bindo',
+        q: "(1) Pembangunan jalur sepeda di pusat kota bertujuan mengurangi kemacetan dan polusi udara. (2) Jalur khusus tersebut dilengkapi pembatas fisik demi keselamatan pesepeda. (3) Meskipun demikian, masih ditemukan pengendara motor yang menerobos jalur tersebut pada jam sibuk. (4) Petugas dinas perhubungan secara berkala melakukan penertiban di persimpangan utama. (5) Kesadaran bersama diperlukan agar fasilitas publik ini berfungsi secara optimal sekali.\nKalimat yang tidak efektif karena mengandung pemborosan kata (pleonasme) adalah nomor...",
+        opts: ["(1)", "(2)", "(3)", "(4)", "(5)"],
+        ans: 4,
+        exp: "Kalimat (5) menggunakan 'optimal sekali' (kata 'optimal' sudah bermakna paling baik/maksimal sehingga tidak perlu ditambah 'sekali')."
+      }
+    ];
+
+    // --- TIU VERBAL BANK (Analogi Kata/Kalimat, Silogisme, Argumen vs Fakta, Analitis) ---
+    const TIU_VERBAL_BANK = [
+      {
+        q: "Argumen 1: Penggunaan label bergambar pada tempat sampah membantu pengunjung taman memilah sampah dengan benar.\nArgumen 2: Penambahan jumlah tempat sampah mengurangi sampah yang dibuang sembarangan.\nFakta: Pengelola mengganti label teks menjadi label bergambar tanpa menambah jumlah atau mengubah lokasi tempat sampah. Hasilnya, ketepatan pemilahan sampah naik dari 60% menjadi 85%.\nPengaruh fakta tersebut terhadap kedua argumen adalah...",
+        opts: [
+          "Memperkuat argumen 1.",
+          "Memperkuat argumen 2.",
+          "Memperlemah argumen 1.",
+          "Memperlemah argumen 2.",
+          "Tidak berkaitan langsung dengan argumen 1 maupun argumen 2."
+        ],
+        ans: 0,
+        exp: "Fakta menunjukkan jumlah tempat sampah tidak berubah, hanya label bergambar yang ditambahkan dan terbukti menaikkan ketepatan pemilahan dari 60% ke 85%. Ini memperkuat Argumen 1."
+      },
+      {
+        q: "Argumen 1: Penerapan jam masuk kerja fleksibel meningkatkan produktivitas pegawai.\nArgumen 2: Pemberian bonus akhir tahun menurunkan angka keterlambatan pagi.\nFakta: Instansi A menerapkan jam kerja fleksibel tanpa mengubah skema bonus. Angka keterlambatan turun drastis, namun output laporan bulanan tetap sama seperti sebelumnya.\nPengaruh fakta tersebut terhadap kedua argumen adalah...",
+        opts: [
+          "Memperkuat argumen 1.",
+          "Memperkuat argumen 2.",
+          "Memperlemah argumen 1.",
+          "Memperlemah argumen 2.",
+          "Tidak berkaitan dengan keduanya."
+        ],
+        ans: 2,
+        exp: "Jam kerja fleksibel diterapkan tetapi produktivitas (output laporan) tidak meningkat (tetap sama). Fakta ini memperlemah Argumen 1."
+      },
+      {
+        q: "Seorang kurator menata 8 lukisan (A, B, C, D, E, F, G, H) di tiga ruang pamer, tiap ruang minimal 2 lukisan:\n1. Ruang berisi A hanya boleh berisi A dan satu pendamping (B atau H).\n2. C dan D harus berada di ruang berbeda.\n3. Jika E dan F di ruang sama, G harus di ruang lain.\nPenataan yang memenuhi semua ketentuan adalah...",
+        opts: [
+          "Ruang 1: A, B, H | Ruang 2: C, G | Ruang 3: D, E, F",
+          "Ruang 1: A, H | Ruang 2: C, D, G | Ruang 3: B, E, F",
+          "Ruang 1: A, B | Ruang 2: C, E, F, G | Ruang 3: D, H",
+          "Ruang 1: A, E | Ruang 2: C, F, G, H | Ruang 3: B, D",
+          "Ruang 1: A, B | Ruang 2: C, G | Ruang 3: D, E, F, H"
+        ],
+        ans: 4,
+        exp: "Cek syarat: (A) Ruang 1 punya 3 lukisan (langgar syarat 1); (B) C & D satu ruang (langgar syarat 2); (C) E, F, G satu ruang (langgar syarat 3); (D) A bersama E (langgar syarat 1); (E) Memenuhi seluruh syarat 1, 2, dan 3."
+      },
+      {
+        q: "Seekor kucing memiliki kumis dan cakar. Hubungan yang sama terdapat pada kalimat...",
+        opts: [
+          "Sebuah buku memiliki sampul dan daftar isi.",
+          "Seorang pelukis memiliki kanvas dan kuas.",
+          "Sebuah mobil memiliki jalan raya dan bensin.",
+          "Seekor ikan memiliki kolam dan sirip.",
+          "Sebuah rumah memiliki taman dan tetangga."
+        ],
+        ans: 0,
+        exp: "Kumis dan cakar adalah bagian fisik inheren dari kucing; sama seperti sampul dan daftar isi adalah bagian inheren dari sebuah buku."
+      },
+      {
+        q: "KOMPOR : API = LAMPU : ...",
+        opts: ["Listrik", "Cahaya", "Kaca", "Malam", "Saklar"],
+        ans: 1,
+        exp: "Hubungan fungsional: Kompor menghasilkan api; Lampu menghasilkan cahaya."
+      },
+      {
+        q: "DOKTER : STETOSKOP = ASTRONOM : ...",
+        opts: ["Bintang", "Teleskop", "Roket", "Planet", "Observatorium"],
+        ans: 1,
+        exp: "Hubungan profesi & alat kerja: Dokter menggunakan stetoskop; Astronom menggunakan teleskop."
+      },
+      {
+        q: "GURUN : KERING = KUTUB : ...",
+        opts: ["Salju", "Es", "Dingin", "Pinguin", "Putih"],
+        ans: 2,
+        exp: "Hubungan tempat & sifat suhu/kondisi: Gurun berciri kering; Kutub berciri dingin."
+      },
+      {
+        q: "KUAS : PELUKIS = PAHAT : ...",
+        opts: ["Kayu", "Patung", "Pemahat", "Batu", "Palu"],
+        ans: 2,
+        exp: "Alat digunakan oleh profesi (arah kiri ke kanan): Kuas digunakan oleh pelukis; Pahat digunakan oleh pemahat."
+      },
+      {
+        q: "Semua pejabat fungsional wajib menguasai literasi digital. Sebagian pegawai yang menguasai literasi digital mahir analisis data. Seseorang yang tidak mahir analisis data bukanlah pejabat fungsional atau merupakan pegawai baru. Kesimpulan yang paling tepat adalah...",
+        opts: [
+          "Semua pegawai baru pasti tidak menguasai literasi digital.",
+          "Sebagian pejabat fungsional tidak mahir analisis data.",
+          "Pejabat fungsional yang menguasai literasi digital pasti mahir analisis data.",
+          "Semua yang mahir analisis data adalah pejabat fungsional.",
+          "Tidak ada kesimpulan yang tepat."
+        ],
+        ans: 1,
+        exp: "Karena tidak semua yang menguasai literasi digital mahir analisis data, maka sebagian pejabat fungsional (yang semuanya menguasai literasi digital) tidak mahir analisis data."
+      },
+      {
+        q: "Jika hari hujan, maka jalanan macet. Jika jalanan macet, maka Andi datang terlambat. Hari ini Andi tidak datang terlambat. Kesimpulan yang sah adalah...",
+        opts: [
+          "Hari ini hujan.",
+          "Jalanan macet tetapi tidak hujan.",
+          "Hari ini tidak hujan.",
+          "Andi naik kereta.",
+          "Jalanan mungkin macet."
+        ],
+        ans: 2,
+        exp: "Silogisme rantai + Modus Tollens: Hujan → Macet → Terlambat. Karena Tidak Terlambat (~Q), maka Tidak Macet dan Tidak Hujan (~P)."
+      },
+      {
+        q: "Semua peserta SKD membawa kartu ujian. Sebagian peserta SKD adalah lulusan Cumlaude. Kesimpulan yang paling tepat adalah...",
+        opts: [
+          "Semua lulusan Cumlaude adalah peserta SKD.",
+          "Sebagian peserta SKD yang lulusan Cumlaude tidak membawa kartu ujian.",
+          "Sebagian lulusan Cumlaude membawa kartu ujian.",
+          "Semua peserta SKD adalah lulusan Cumlaude.",
+          "Tidak ada lulusan Cumlaude yang membawa kartu ujian."
+        ],
+        ans: 2,
+        exp: "Sebagian peserta SKD adalah Cumlaude, dan seluruh peserta SKD membawa kartu ujian. Jadi sebagian lulusan Cumlaude (yang ikut SKD) pasti membawa kartu ujian."
+      },
+      {
+        q: "Negasi (ingkaran) dari pernyataan 'Semua ASN wajib mengikuti apel pagi' adalah...",
+        opts: [
+          "Semua ASN tidak wajib mengikuti apel pagi.",
+          "Ada ASN yang tidak wajib mengikuti apel pagi.",
+          "Tidak ada ASN yang mengikuti apel pagi.",
+          "Sebagian ASN wajib mengikuti apel pagi.",
+          "Jika bukan ASN maka tidak apel pagi."
+        ],
+        ans: 1,
+        exp: "Ingkaran dari kuantor universal 'Semua A adalah B' adalah kuantor eksistensial 'Ada/Sebagian A yang bukan/tidak B'."
+      },
+      {
+        q: "Lima pelari A, B, C, D, E finis berurutan. A finis sebelum B, tetapi setelah C. D finis tepat sebelum E, dan E finis sebelum C. Urutan pelari yang finis paling akhir adalah...",
+        opts: ["A", "B", "C", "D", "E"],
+        ans: 1,
+        exp: "Dari petunjuk: D → E → C → A → B. Pelari yang finis paling akhir adalah B."
+      },
+      {
+        q: "Enam orang (P, Q, R, S, T, U) duduk melingkar. P berhadapan dengan S. Q di sebelah kanan P. R di antara S dan Q? Tidak, R di sebelah kiri S. Jika U duduk di antara P dan T, siapakah yang berhadapan dengan Q?",
+        opts: ["P", "R", "T", "U", "S"],
+        ans: 2,
+        exp: "Susunan searah jarum jam: P - U - T - S - R - Q (sehingga Q di kanan/sebelah P, R di kiri S, P berhadapan S). Maka yang berhadapan dengan Q adalah T."
+      },
+      {
+        q: "SENYAP : BISING = HEMAT : ...",
+        opts: ["Kaya", "Boros", "Pelit", "Cermat", "Uang"],
+        ans: 1,
+        exp: "Antonim (lawan kata): Senyap berlawanan dengan bising; Hemat berlawanan dengan boros."
+      },
+      {
+        q: "Setiap pegawai yang rajin mendapat bonus. Budi tidak mendapat bonus. Kesimpulan yang benar adalah...",
+        opts: [
+          "Budi pegawai yang rajin.",
+          "Budi bukan pegawai yang rajin.",
+          "Sebagian pegawai rajin tidak dapat bonus.",
+          "Budi sedang cuti.",
+          "Semua pegawai tidak dapat bonus."
+        ],
+        ans: 1,
+        exp: "Modus Tollens: Rajin → Bonus. Tidak Bonus (~Q) ⇒ Tidak Rajin (~P)."
+      },
+      {
+        q: "Jadwal piket Senin–Jumat diisi oleh 5 pegawai: Ani, Beni, Cici, Doni, Eka (1 orang/hari). Ani piket sebelum Cici. Beni piket pada hari Rabu. Doni piket tepat setelah Ani. Jika Eka piket hari Jumat, kapan Cici piket?",
+        opts: ["Senin", "Selasa", "Rabu", "Kamis", "Jumat"],
+        ans: 3,
+        exp: "Rabu = Beni, Jumat = Eka. Tersisa Senin, Selasa, Kamis. Karena Doni tepat setelah Ani, maka Ani = Senin, Doni = Selasa, sehingga Cici = Kamis."
+      },
+      {
+        q: "PENA : TINTA = MOBIL : ...",
+        opts: ["Roda", "Jalan", "Bensin", "Sopir", "Mesin"],
+        ans: 2,
+        exp: "Pena membutuhkan tinta agar dapat berfungsi menulis; Mobil membutuhkan bensin agar dapat berjalan."
+      },
+      {
+        q: "Semua mahasiswa tingkat akhir sedang menyusun skripsi. Tidak ada penyusun skripsi yang boleh libur penelitian. Ani adalah mahasiswa tingkat akhir. Kesimpulannya...",
+        opts: [
+          "Ani boleh libur penelitian.",
+          "Ani tidak boleh libur penelitian.",
+          "Sebagian mahasiswa tingkat akhir tidak menyusun skripsi.",
+          "Ani bukan penyusun skripsi.",
+          "Tidak dapat disimpulkan."
+        ],
+        ans: 1,
+        exp: "Ani → Mahasiswa tingkat akhir → Menyusun skripsi → Tidak boleh libur penelitian."
+      }
+    ];
+
+    // --- TIU FIGURAL SVG GENERATOR ---
+    function makeFiguralQuestion(variant) {
+      // 6 deterministic figural variants (Rotasi, Matriks 3x3, Tambah Titik, XOR, Odd-One-Out Lingkaran, Odd-One-Out Pencerminan)
+      const v = variant % 6;
+      if (v === 0) {
+        // Rotasi panah searah jarum jam 90 derajat setiap langkah: 0 -> 90 -> 180 -> ? (270)
+        const arrow = (deg) => `<g transform="translate(30,30) rotate(${deg})"><line x1="0" y1="16" x2="0" y2="-14" stroke="#0f172a" stroke-width="3.5" stroke-linecap="round"/><polygon points="0,-20 -7,-8 7,-8" fill="#2563eb"/></g>`;
+        const svg = `<svg width="340" height="80" viewBox="0 0 340 80">
+          <rect x="5" y="10" width="60" height="60" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+          <g transform="translate(5,10)">${arrow(0)}</g>
+          <text x="77" y="45" font-size="18" fill="#64748b">→</text>
+          <rect x="95" y="10" width="60" height="60" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+          <g transform="translate(95,10)">${arrow(90)}</g>
+          <text x="167" y="45" font-size="18" fill="#64748b">→</text>
+          <rect x="185" y="10" width="60" height="60" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+          <g transform="translate(185,10)">${arrow(180)}</g>
+          <text x="257" y="45" font-size="18" fill="#64748b">→</text>
+          <rect x="275" y="10" width="60" height="60" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-dasharray="4"/>
+          <text x="305" y="47" text-anchor="middle" font-size="22" font-weight="bold" fill="#2563eb">?</text>
+        </svg>`;
+        return {
+          q: "Perhatikan seri gambar berikut. Arah panah pada kotak keempat (?) seharusnya menghadap ke...",
+          svg,
+          opts: ["Atas (0°)", "Kanan (90°)", "Bawah (180°)", "Kiri (270°)", "Serong kanan atas (45°)"],
+          ans: 3,
+          exp: "Pola R (Rotasi): Panah berputar 90° searah jarum jam setiap langkah: Atas (0°) → Kanan (90°) → Bawah (180°) → Kiri (270°)."
+        };
+      } else if (v === 1) {
+        // Matriks 3x3: Jumlah garis/titik per baris bertambah +1 atau pola jumlah sisi
+        const poly = (sides, cx, cy) => {
+          if (sides === 3) return `<polygon points="${cx},${cy-14} ${cx-14},${cy+12} ${cx+14},${cy+12}" fill="none" stroke="#059669" stroke-width="2.5"/>`;
+          if (sides === 4) return `<rect x="${cx-13}" y="${cy-13}" width="26" height="26" fill="none" stroke="#059669" stroke-width="2.5"/>`;
+          if (sides === 5) return `<polygon points="${cx},${cy-15} ${cx+14},${cy-4} ${cx+9},${cy+13} ${cx-9},${cy+13} ${cx-14},${cy-4}" fill="none" stroke="#059669" stroke-width="2.5"/>`;
+          return `<circle cx="${cx}" cy="${cy}" r="13" fill="none" stroke="#059669" stroke-width="2.5"/>`;
+        };
+        const svg = `<svg width="210" height="210" viewBox="0 0 210 210">
+          <rect x="5" y="5" width="200" height="200" rx="8" fill="#f8fafc" stroke="#94a3b8"/>
+          <line x1="71" y1="5" x2="71" y2="205" stroke="#cbd5e1"/><line x1="138" y1="5" x2="138" y2="205" stroke="#cbd5e1"/>
+          <line x1="5" y1="71" x2="205" y2="71" stroke="#cbd5e1"/><line x1="5" y1="138" x2="205" y2="138" stroke="#cbd5e1"/>
+          ${poly(3,38,38)}${poly(4,105,38)}${poly(5,172,38)}
+          ${poly(4,38,105)}${poly(5,105,105)}${poly(3,172,105)}
+          ${poly(5,38,172)}${poly(3,105,172)}
+          <text x="172" y="180" text-anchor="middle" font-size="24" font-weight="bold" fill="#2563eb">?</text>
+        </svg>`;
+        return {
+          q: "Perhatikan Matriks 3×3 berikut. Bangun datar yang tepat untuk mengisi tanda tanya (?) adalah...",
+          svg,
+          opts: ["Segitiga (3 sisi)", "Persegi (4 sisi)", "Segilima (5 sisi)", "Lingkaran", "Segienam (6 sisi)"],
+          ans: 1,
+          exp: "Pola Matriks 3×3 (Latin Square): Setiap baris dan kolom memuat tepat 1 Segitiga, 1 Persegi, dan 1 Segilima. Baris ke-3 sudah memiliki Segilima dan Segitiga, maka kotak (?) adalah Persegi (4 sisi)."
+        };
+      } else if (v === 2) {
+        // Penambahan titik +2 tiap langkah: 1, 3, 5 -> 7 titik
+        const dots = (n, ox) => {
+          let s = '';
+          for (let i = 0; i < n; i++) {
+            const x = ox + 16 + (i % 3) * 14;
+            const y = 26 + Math.floor(i / 3) * 16;
+            s += `<circle cx="${x}" cy="${y}" r="4.5" fill="#d97706"/>`;
+          }
+          return s;
+        };
+        const svg = `<svg width="340" height="80" viewBox="0 0 340 80">
+          <rect x="5" y="10" width="60" height="60" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>${dots(1,5)}
+          <text x="77" y="45" font-size="18" fill="#64748b">→</text>
+          <rect x="95" y="10" width="60" height="60" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>${dots(3,95)}
+          <text x="167" y="45" font-size="18" fill="#64748b">→</text>
+          <rect x="185" y="10" width="60" height="60" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>${dots(5,185)}
+          <text x="257" y="45" font-size="18" fill="#64748b">→</text>
+          <rect x="275" y="10" width="60" height="60" rx="8" fill="#fffbeb" stroke="#d97706" stroke-dasharray="4"/>
+          <text x="305" y="47" text-anchor="middle" font-size="22" font-weight="bold" fill="#d97706">?</text>
+        </svg>`;
+        return {
+          q: "Berdasarkan pola penambahan elemen pada serial gambar di atas, berapa jumlah titik pada kotak keempat (?)?",
+          svg,
+          opts: ["6 titik", "7 titik", "8 titik", "9 titik", "10 titik"],
+          ans: 1,
+          exp: "Pola T (Tambah elemen): Jumlah titik bertambah +2 setiap langkah: 1 → 3 → 5 → 7 titik."
+        };
+      } else if (v === 3) {
+        // Ketidaksamaan gambar / XOR matriks 2x1 -> 3
+        const svg = `<svg width="260" height="80" viewBox="0 0 260 80">
+          <rect x="5" y="10" width="60" height="60" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+          <line x1="15" y1="20" x2="55" y2="20" stroke="#0f172a" stroke-width="3"/>
+          <line x1="15" y1="60" x2="55" y2="60" stroke="#0f172a" stroke-width="3"/>
+          <text x="76" y="46" font-size="18" font-weight="bold" fill="#64748b">+</text>
+          <rect x="95" y="10" width="60" height="60" rx="8" fill="#f8fafc" stroke="#cbd5e1"/>
+          <line x1="105" y1="20" x2="145" y2="20" stroke="#0f172a" stroke-width="3"/>
+          <line x1="125" y1="20" x2="125" y2="60" stroke="#0f172a" stroke-width="3"/>
+          <text x="167" y="46" font-size="18" font-weight="bold" fill="#64748b">=</text>
+          <rect x="190" y="10" width="60" height="60" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-dasharray="4"/>
+          <text x="220" y="47" text-anchor="middle" font-size="22" font-weight="bold" fill="#2563eb">?</text>
+        </svg>`;
+        return {
+          q: "Dengan aturan XOR matriks (garis di posisi yang sama saling menghilangkan, garis yang berbeda tetap muncul), hasil gambar ketiga (?) terdiri dari...",
+          svg,
+          opts: [
+            "Hanya 1 garis horizontal di atas",
+            "1 garis horizontal di bawah dan 1 garis vertikal di tengah",
+            "2 garis horizontal dan 1 garis vertikal",
+            "Kosong tanpa garis",
+            "Hanya 1 garis vertikal di tengah"
+          ],
+          ans: 1,
+          exp: "Garis horizontal atas muncul di kotak 1 & 2 (sama → hilang). Garis horizontal bawah hanya di kotak 1, dan garis vertikal tengah hanya di kotak 2 (beda → tetap muncul)."
+        };
+      } else if (v === 4) {
+        // Odd-One-Out (Ketidaksamaan): 4 gambar punya 2 irisan saling lepas/berbeda, 1 gambar semua saling beririsan
+        const vennA = `<svg width="90" height="54" viewBox="0 0 90 54"><circle cx="28" cy="27" r="15" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="45" cy="27" r="15" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="62" cy="27" r="15" fill="none" stroke="#0f172a" stroke-width="2"/></svg>`;
+        const vennB = `<svg width="90" height="54" viewBox="0 0 90 54"><circle cx="45" cy="18" r="14" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="45" cy="30" r="14" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="45" cy="40" r="11" fill="none" stroke="#0f172a" stroke-width="2"/></svg>`;
+        const vennC = `<svg width="90" height="54" viewBox="0 0 90 54"><circle cx="30" cy="20" r="14" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="60" cy="20" r="14" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="45" cy="36" r="14" fill="none" stroke="#0f172a" stroke-width="2"/></svg>`;
+        const vennD = `<svg width="90" height="54" viewBox="0 0 90 54"><circle cx="24" cy="27" r="14" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="45" cy="27" r="14" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="66" cy="27" r="14" fill="none" stroke="#0f172a" stroke-width="2"/></svg>`;
+        const vennE = `<svg width="90" height="54" viewBox="0 0 90 54"><circle cx="22" cy="27" r="14" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="68" cy="27" r="14" fill="none" stroke="#0f172a" stroke-width="2"/><circle cx="45" cy="27" r="14" fill="none" stroke="#0f172a" stroke-width="2"/></svg>`;
+        return {
+          q: "Ketidaksamaan Gambar (Odd-One-Out): Manakah gambar diagram lingkaran yang memiliki pola hubungan BERBEDA dari keempat gambar lainnya?",
+          opts: [vennA, vennB, vennC, vennD, vennE],
+          ans: 2,
+          exp: "Pada gambar C, ketiga lingkaran saling beririsan membentuk satu irisan bersama di tengah (segitiga). Pada A, B, D, E tidak ada satu titik temu ketiga lingkaran secara merata."
+        };
+      } else {
+        // Odd-One-Out (Rotasi vs Pencerminan huruf F/L)
+        const fShape = (tr) => `<svg width="56" height="56" viewBox="0 0 56 56"><g transform="${tr}"><path d="M18,12 L18,44 M18,12 L38,12 M18,26 L32,26" stroke="#2563eb" stroke-width="4" stroke-linecap="round" fill="none"/></g></svg>`;
+        return {
+          q: "Ketidaksamaan Gambar: Empat gambar di bawah ini merupakan hasil ROTASI dari bentuk yang sama, sedangkan satu gambar merupakan hasil PENCERMINAN. Manakah yang berbeda?",
+          opts: [
+            fShape("rotate(0 28 28)"),
+            fShape("rotate(90 28 28)"),
+            fShape("translate(56,0) scale(-1,1)"),
+            fShape("rotate(180 28 28)"),
+            fShape("rotate(270 28 28)")
+          ],
+          ans: 2,
+          exp: "Opsi A, B, D, dan E adalah huruf 'F' yang diputar (0°, 90°, 180°, 270°). Opsi C adalah hasil pencerminan horizontal sehingga orientasinya terbalik."
+        };
+      }
+    }
+
+    // --- TIU NUMERIK DETERMINISTIC GENERATOR (12 TIPE LENGKAP + KISI-KISI 2026-2027) ---
+    function generateNumerikQuestion(seed) {
+      const rng = mulberry32(seed);
+      const type = seed % 12;
+
+      if (type === 0) {
+        // Barisan Aritmatika: U_n atau S_n
+        const a = Math.floor(rng() * 6) + 2;
+        const b = Math.floor(rng() * 5) + 3;
+        const n = Math.floor(rng() * 8) + 12;
+        const askSn = seed % 2 === 0;
+        const un = a + (n - 1) * b;
+        const sn = (n / 2) * (a + un);
+        const correct = askSn ? sn : un;
+        const seq = `${a}, ${a+b}, ${a+2*b}, ${a+3*b}, ...`;
+        const distractors = [correct - b, correct + b, correct + 2*b, correct - 2];
+        const opts = shuffleWithSeed([correct, ...distractors], seed + 11).map(String);
+        return {
+          q: askSn
+            ? `Diketahui barisan aritmatika: ${seq}. Jumlah ${n} suku pertama (S${n}) dari barisan tersebut adalah...`
+            : `Diketahui barisan aritmatika: ${seq}. Nilai suku ke-${n} (U${n}) dari barisan tersebut adalah...`,
+          opts,
+          ans: opts.indexOf(String(correct)),
+          exp: askSn
+            ? `Diketahui a = ${a}, b = ${b}, n = ${n}. U${n} = ${a} + (${n}-1)×${b} = ${un}. Maka S${n} = (${n}/2)×(${a} + ${un}) = ${sn}.`
+            : `Diketahui a = ${a}, b = ${b}. Rumus Uₙ = a + (n-1)b → U${n} = ${a} + ${n-1}×${b} = ${un}.`
+        };
+      } else if (type === 1) {
+        // Barisan Geometri: U_n
+        const a = Math.floor(rng() * 4) + 2;
+        const r = Math.floor(rng() * 2) + 2; // 2 or 3
+        const u2 = a * r;
+        const u4 = a * Math.pow(r, 3);
+        const u6 = a * Math.pow(r, 5);
+        const opts = shuffleWithSeed([u6, u6 / r, u6 * r, u6 + a, u6 - a], seed + 22).map(String);
+        return {
+          q: `Suku ke-2 suatu barisan geometri adalah ${u2} dan suku ke-4 adalah ${u4}. Suku ke-6 (U6) barisan tersebut adalah...`,
+          opts,
+          ans: opts.indexOf(String(u6)),
+          exp: `U4 / U2 = r² = ${u4}/${u2} = ${r*r} → r = ${r}. Maka U6 = U4 × r² = ${u4} × ${r*r} = ${u6}.`
+        };
+      } else if (type === 2) {
+        // Deret Pola Angka
+        const start = Math.floor(rng() * 5) + 3;
+        const d1 = Math.floor(rng() * 3) + 2;
+        // Pola tingkat 2: +d1, +(d1+2), +(d1+4), +(d1+6), +(d1+8)
+        const arr = [start];
+        for (let i = 0; i < 5; i++) arr.push(arr[i] + d1 + i * 2);
+        const ansVal = arr[5];
+        const shown = arr.slice(0, 5).join(', ') + ', ...';
+        const opts = shuffleWithSeed([ansVal, ansVal - 2, ansVal + 2, ansVal + 4, ansVal - 4], seed + 33).map(String);
+        return {
+          q: `Tentukan angka selanjutnya pada deret berikut: ${shown}`,
+          opts,
+          ans: opts.indexOf(String(ansVal)),
+          exp: `Selisih tingkat 1 bertambah +2 setiap langkah: +${d1}, +${d1+2}, +${d1+4}, +${d1+6}, lalu +${d1+8}. Jadi ${arr[4]} + ${d1+8} = ${ansVal}.`
+        };
+      } else if (type === 3) {
+        // Aritmatika Sosial: Diskon Bertingkat
+        const pairs = [[20, 10], [30, 20], [50, 20], [40, 10], [25, 20]];
+        const [d1, d2] = pairs[seed % pairs.length];
+        const harga = (Math.floor(rng() * 4) + 2) * 100000;
+        const discPct = d1 + d2 - (d1 * d2) / 100;
+        const bayar = harga * (100 - discPct) / 100;
+        const wrong1 = harga * (100 - (d1 + d2)) / 100;
+        const opts = shuffleWithSeed([bayar, wrong1, bayar + 10000, bayar - 10000, bayar + 20000], seed + 44)
+          .map(v => `Rp${v.toLocaleString('id-ID')}`);
+        return {
+          q: `Sebuah barang seharga Rp${harga.toLocaleString('id-ID')} mendapat diskon bertingkat ${d1}% + ${d2}%. Harga yang harus dibayar adalah...`,
+          opts,
+          ans: opts.indexOf(`Rp${bayar.toLocaleString('id-ID')}`),
+          exp: `Diskon total = ${d1} + ${d2} - (${d1}×${d2})/100 = ${discPct}%. Harga bayar = ${100 - discPct}% × Rp${harga.toLocaleString('id-ID')} = Rp${bayar.toLocaleString('id-ID')}.`
+        };
+      } else if (type === 4) {
+        // Perbandingan Berbalik Nilai (Pekerja & Hari)
+        const o1 = (Math.floor(rng() * 3) + 2) * 5; // 10, 15, 20
+        const h1 = (Math.floor(rng() * 3) + 2) * 6; // 12, 18, 24
+        const totalWork = o1 * h1;
+        const o2 = o1 + 5;
+        // ensure clean division if possible, fallback to clean pair
+        const cleanPairs = [
+          [12, 15, 18, 10], [20, 12, 15, 16], [10, 18, 15, 12], [24, 10, 12, 20], [16, 15, 20, 12]
+        ];
+        const [p1, d_1, p2, d_2] = cleanPairs[seed % cleanPairs.length];
+        const opts = shuffleWithSeed([d_2, d_2 + 2, d_2 - 2, d_2 + 4, d_1 + 3], seed + 55).map(v => `${v} hari`);
+        return {
+          q: `Suatu proyek dapat diselesaikan oleh ${p1} pekerja dalam waktu ${d_1} hari. Jika jumlah pekerja diubah menjadi ${p2} orang, berapa hari proyek itu selesai?`,
+          opts,
+          ans: opts.indexOf(`${d_2} hari`),
+          exp: `Perbandingan berbalik nilai (kali lurus): ${p1} × ${d_1} = ${p2} × H₂ → H₂ = (${p1 * d_1}) / ${p2} = ${d_2} hari.`
+        };
+      } else if (type === 5) {
+        // Himpunan (Diagram Venn)
+        const total = 40 + (seed % 3) * 10;
+        const tidak = 5;
+        const both = 8 + (seed % 5);
+        const a = Math.floor(total * 0.55);
+        const b = (total - tidak) + both - a;
+        const opts = shuffleWithSeed([both, both + 3, both - 2, both + 5, both - 4], seed + 66).map(v => `${v} orang`);
+        return {
+          q: `Dari ${total} peserta pelatihan, tercatat ${a} orang menguasai Excel, ${b} orang menguasai PowerPoint, dan ${tidak} orang tidak menguasai keduanya. Banyak peserta yang menguasai keduanya adalah...`,
+          opts,
+          ans: opts.indexOf(`${both} orang`),
+          exp: `Total = A + B - (A∩B) + Tidak Keduanya → ${total} = ${a} + ${b} - x + ${tidak} → x = ${a + b + tidak} - ${total} = ${both} orang.`
+        };
+      } else if (type === 6) {
+        // Statistika: Rata-rata gabungan / jungkat-jungkit
+        const n1 = 10 + (seed % 3) * 5;
+        const x1 = 70;
+        const x2 = 80;
+        const n2 = n1; // simple or 2:1
+        const gab = (x1 + x2) / 2;
+        const ratioPairs = [
+          [70, 80, 74, "3 : 2"], [60, 75, 65, "2 : 1"], [72, 84, 76, "2 : 1"], [65, 85, 73, "3 : 2"]
+        ];
+        const [m1, m2, mg, ansRatio] = ratioPairs[seed % ratioPairs.length];
+        const opts = shuffleWithSeed([ansRatio, "1 : 2", "2 : 3", "4 : 3", "1 : 3"], seed + 77);
+        return {
+          q: `Rata-rata nilai ujian kelas A adalah ${m1} dan kelas B adalah ${m2}. Jika rata-rata gabungan kedua kelas adalah ${mg}, perbandingan jumlah siswa kelas A dan kelas B adalah...`,
+          opts,
+          ans: opts.indexOf(ansRatio),
+          exp: `Trik jungkat-jungkit: Selisih A = |${m1} - ${mg}| = ${Math.abs(m1-mg)}, Selisih B = |${m2} - ${mg}| = ${Math.abs(m2-mg)}. Perbandingan dibalik: A : B = ${Math.abs(m2-mg)} : ${Math.abs(m1-mg)} = ${ansRatio}.`
+        };
+      } else if (type === 7) {
+        // Perbandingan Kuantitatif P vs Q
+        const pChoices = [
+          {
+            q: "Diketahui x adalah bilangan bulat dan P = x², sedangkan Q = x. Hubungan yang tepat antara P dan Q adalah...",
+            opts: ["P > Q", "P < Q", "P = Q", "P + Q = 0", "Informasi tidak cukup untuk menentukan hubungan P dan Q"],
+            ans: 4,
+            exp: "Uji 4 jenis angka: Jika x = 2 → P=4 > Q=2. Jika x = 1 → P=1 = Q=1. Karena hasilnya berubah-ubah, hubungan tidak dapat ditentukan."
+          },
+          {
+            q: "Jika a > 0 dan b < 0, dengan P = a - b dan Q = a + b. Hubungan antara P dan Q adalah...",
+            opts: ["P > Q", "P < Q", "P = Q", "P = 2Q", "Tidak dapat ditentukan"],
+            ans: 0,
+            exp: "Karena b < 0 (negatif), maka -b bernilai positif. Jadi P = a - b = a + |b| pasti lebih besar dari Q = a + b = a - |b|."
+          }
+        ];
+        return pChoices[seed % pChoices.length];
+      } else if (type === 8) {
+        // Estimasi Perhitungan Cepat (dinamis)
+        const base = (Math.floor(rng() * 6) + 4) * 100; // 400..900
+        const approxBase = base + (Math.floor(rng() * 7) - 3);
+        const div = Math.floor(rng() * 15) + 12; // 12..26
+        const mult = Math.floor(rng() * 4) + 3; // 3..6
+        const num = div * mult;
+        const ansVal = base * mult;
+        const opts = shuffleWithSeed([ansVal, ansVal - 200, ansVal + 200, ansVal - 400, ansVal + 400], seed + 81)
+          .map(v => v.toLocaleString('id-ID'));
+        return {
+          q: `Estimasi terdekat dari hasil perhitungan (${approxBase} × ${num}) / ${div} adalah...`,
+          opts,
+          ans: opts.indexOf(ansVal.toLocaleString('id-ID')),
+          exp: `${num} / ${div} = ${mult}, dan ${approxBase} ≈ ${base}. Maka ${base} × ${mult} = ${ansVal.toLocaleString('id-ID')}.`
+        };
+      } else if (type === 9) {
+        // Perbandingan Operasi Setara (dinamis)
+        const f1 = Math.floor(rng() * 5) + 6; // 6..10
+        const f2 = Math.floor(rng() * 5) + 7; // 7..11
+        const target = f1 * f2;
+        const d = Math.floor(rng() * 12) + 18; // 18..29
+        const dividend = d * target;
+        const correctStr = `${dividend.toLocaleString('id-ID')} ÷ ${d} sama dengan ${f1} × ${f2}`;
+        const wrongs = [
+          `${((d + 1) * (target - 2)).toLocaleString('id-ID')} ÷ ${d + 1} sama dengan ${f1} × ${f2}`,
+          `${((d - 1) * (target + 3)).toLocaleString('id-ID')} ÷ ${d - 1} sama dengan ${f1 + 1} × ${f2}`,
+          `${((d + 2) * (target - 4)).toLocaleString('id-ID')} ÷ ${d + 2} sama dengan ${f1} × ${f2 - 1}`,
+          `${((d + 3) * (target + 1)).toLocaleString('id-ID')} ÷ ${d + 3} sama dengan ${f1 - 1} × ${f2 + 1}`
+        ];
+        const opts = shuffleWithSeed([correctStr, ...wrongs], seed + 91);
+        return {
+          q: "Pasangan operasi hitung berikut yang menghasilkan nilai yang SAMA adalah...",
+          opts,
+          ans: opts.indexOf(correctStr),
+          exp: `${dividend.toLocaleString('id-ID')} ÷ ${d} = ${target}, dan ${f1} × ${f2} = ${target}.`
+        };
+      } else if (type === 10) {
+        // Kecukupan Data / Data Sufficiency (variatif 5 skenario)
+        const dsList = [
+          {
+            q: "Dua pompa mengalirkan air dengan debit tetap: Pompa A (18 liter/menit selama a menit) dan Pompa B (24 liter/menit selama b menit). Berapa menit pompa B beroperasi? Putuskan apakah pernyataan (1) dan (2) cukup.\n(1) Volume air pompa A sama dengan volume air pompa B.\n(2) Pompa A beroperasi selama 12 menit.",
+            ans: 2,
+            exp: "Dari (1): 18a = 24b (masih ada 2 variabel). Dari (2): a = 12. Jika digabung: 18(12) = 24b → b = 9 menit. Jadi keduanya bersama-sama cukup."
+          },
+          {
+            q: "Berapa luas persegi panjang ABCD? Putuskan kecukupan pernyataan berikut:\n(1) Keliling persegi panjang ABCD adalah 36 cm.\n(2) Panjangnya 2 cm lebih panjang dari lebarnya.",
+            ans: 2,
+            exp: "Dari (1) didapat p + l = 18. Dari (2) didapat p - l = 2. Digabung: p = 10 cm, l = 8 cm, luas = 80 cm²."
+          },
+          {
+            q: "Berapakah nilai bilangan bulat positif x?\n(1) x adalah bilangan prima genap.\n(2) x² = 4.",
+            ans: 3,
+            exp: "Dari (1) saja: satu-satunya bilangan prima genap adalah 2 (cukup). Dari (2) saja: karena x positif dan x² = 4, maka x = 2 (cukup). Masing-masing pernyataan saja cukup."
+          },
+          {
+            q: "Apakah rata-rata nilai 5 siswa lebih dari 75?\n(1) Nilai terkecil adalah 76.\n(2) Nilai terbesar adalah 90.",
+            ans: 0,
+            exp: "Dari (1): jika nilai terkecil saja 76, maka seluruh nilai ≥ 76 sehingga rata-rata pasti > 75 (cukup). Dari (2) saja tidak cukup."
+          }
+        ];
+        const picked = dsList[seed % dsList.length];
+        return {
+          q: picked.q,
+          opts: [
+            "Pernyataan (1) saja cukup, tetapi pernyataan (2) saja tidak cukup.",
+            "Pernyataan (2) saja cukup, tetapi pernyataan (1) saja tidak cukup.",
+            "Kedua pernyataan bersama-sama cukup, tetapi masing-masing saja tidak cukup.",
+            "Masing-masing pernyataan saja cukup.",
+            "Kedua pernyataan bersama-sama tidak cukup."
+          ],
+          ans: picked.ans,
+          exp: picked.exp
+        };
+      } else {
+        // Pola Bilangan Kotak & Tabel X-Y (dinamis)
+        if (seed % 2 === 0) {
+          const mult = Math.floor(rng() * 4) + 4; // 4..7
+          const a = Math.floor(rng() * 5) + 3, b = a + 3;
+          const c = Math.floor(rng() * 5) + 6, d = c + 4;
+          const ansVal = c * mult;
+          const opts = shuffleWithSeed([ansVal, ansVal - mult, ansVal + mult, ansVal + 2, ansVal - 2], seed + 97).map(String);
+          return {
+            q: `Perhatikan pola bilangan kotak 2×2 berikut:\nKotak contoh: Baris atas [${a} | ${b}], Baris bawah [${b * mult} | ${a * mult}]\nKotak soal: Baris atas [${c} | ${d}], Baris bawah [${d * mult} | ?]\nBilangan yang tepat menggantikan (?) adalah...`,
+            opts,
+            ans: opts.indexOf(String(ansVal)),
+            exp: `Pola silang dikali ${mult}: Kiri atas × ${mult} = kanan bawah (${a}×${mult}=${a*mult}), Kanan atas × ${mult} = kiri bawah (${b}×${mult}=${b*mult}). Maka ${c} × ${mult} = ${ansVal}.`
+          };
+        } else {
+          const c = Math.floor(rng() * 6) + 2; // Y = X^2 + c
+          const xs = [2, 4, 6, 8];
+          const ys = xs.map(x => x * x + c);
+          const ansVal = ys[3];
+          const opts = shuffleWithSeed([ansVal, ansVal - 2, ansVal + 2, ansVal + 4, ansVal - 4], seed + 99).map(String);
+          return {
+            q: `Perhatikan tabel hubungan X dan Y berikut:\nX: ${xs.join(' | ')}\nY: ${ys[0]} | ${ys[1]} | ${ys[2]} | ?\nNilai yang tepat menggantikan (?) adalah...`,
+            opts,
+            ans: opts.indexOf(String(ansVal)),
+            exp: `Pola hubungan: Y = X² + ${c}. Maka untuk X = ${xs[3]}: Y = ${xs[3]}² + ${c} = ${xs[3]*xs[3]} + ${c} = ${ansVal}.`
+          };
+        }
+      }
+    }
+
+    // --- TKP BANK (skenario dilema realistis tanpa opsi ekstrem + label aspek) ---
+    const TKP_BANK = [
+      {
+        q: "Anda adalah staf administrasi kecamatan. Seorang warga meminta surat rekomendasi, tetapi hanya menjelaskan bahwa dokumen itu diperlukan untuk melanjutkan pengajuan yang ditolak instansi lain. Tindakan awal Anda adalah... (Pelayanan Publik)",
+        opts: [
+          "Menjelaskan beberapa jenis surat rekomendasi lalu meminta warga memilih jenis yang menurutnya sesuai.",
+          "Menanyakan keperluan pengajuan dan alasan penolakannya sebelum menentukan layanan yang sesuai.",
+          "Memproses surat rekomendasi yang paling sering diminta agar warga segera memiliki dokumen tambahan.",
+          "Menjelaskan persyaratan surat rekomendasi yang diminta sambil memeriksa dokumen yang sudah dibawa.",
+          "Mengarahkan warga kembali ke instansi penolak untuk menentukan sendiri surat yang harus dibawanya."
+        ],
+        scores: [3, 5, 2, 4, 1],
+        exp: "Opsi B (skor 5) paling solutif sebagai langkah awal: menggali kebutuhan spesifik & penyebab penolakan agar layanan yang diberikan tepat sasaran."
+      },
+      {
+        q: "Anda staf komunikasi yang membuat grafik batang kunjungan museum dari 100 menjadi 105 orang. Skala sumbu Y dimulai dari 95 sehingga kenaikan kecil terlihat sangat besar di laman kantor. Sikap Anda adalah... (TIK)",
+        opts: [
+          "Mengubah skala grafik agar dimulai dari nol dan menampilkan jumlah pengunjung sebenarnya.",
+          "Menambahkan angka pada setiap batang grafik agar pembaca melihat jumlah pengunjung langsung.",
+          "Mempertahankan grafik karena kenaikan mencolok dapat menarik perhatian pengunjung laman.",
+          "Menuliskan besarnya kenaikan dalam keterangan gambar sebagai penjelasan tambahan.",
+          "Menyiapkan penjelasan jumlah pengunjung jika ada pembaca yang mempertanyakan grafik."
+        ],
+        scores: [5, 4, 1, 3, 2],
+        exp: "Opsi A (skor 5) menjaga etika literasi data dan transparansi informasi publik dengan tidak memanipulasi skala visual grafik."
+      },
+      {
+        q: "Anda koordinator keamanan acara kampus. Seorang petugas mengusulkan pemeriksaan tas tambahan hanya terhadap pengunjung dari agama tertentu, meski tidak ada laporan ancaman khusus. Sikap Anda adalah... (Antiradikalisme)",
+        opts: [
+          "Meminta petugas menjelaskan pertimbangannya sebelum Anda memutuskan cara pemeriksaan.",
+          "Mengingatkan petugas secara pribadi bahwa agama tidak menunjukkan ancaman keamanan.",
+          "Meminta seluruh petugas melakukan voting untuk menentukan cara pemeriksaan.",
+          "Menetapkan pemeriksaan yang sama bagi seluruh pengunjung dan menolak penggunaan agama sebagai dasar perlakuan.",
+          "Menerapkan pemeriksaan tambahan secara tertutup agar tidak diketahui kelompok lain."
+        ],
+        scores: [3, 4, 2, 5, 1],
+        exp: "Opsi D (skor 5) tegas menolak diskriminasi/religious profiling sekaligus menjamin prosedur keamanan yang adil bagi semua pengunjung."
+      },
+      {
+        q: "Kantor Anda baru meluncurkan aplikasi layanan digital, tetapi banyak warga lansia kebingungan menggunakannya sehingga antrean manual menumpuk. Sikap Anda adalah... (Pelayanan Publik)",
+        opts: [
+          "Menyarankan lansia meminta tolong anak/cucunya di rumah.",
+          "Melaporkan ke pimpinan agar aplikasi dihapus dan kembali manual.",
+          "Melayani lansia dengan ramah sambil menginisiasi meja pendampingan digital khusus lansia.",
+          "Mengabaikan karena tugas Anda hanya mengurus administrasi internal.",
+          "Menempel poster panduan di dinding agar mereka membaca sendiri."
+        ],
+        scores: [3, 1, 5, 1, 2],
+        exp: "Opsi C (skor 5) menggabungkan empati Pelayanan Publik dan adaptasi TIK secara solutif tanpa membebani masyarakat."
+      },
+      {
+        q: "Rekan kerja satu tim Anda sering terlambat mengumpulkan bagian laporannya sehingga menghambat target tim. Sebagai rekan satu tim, tindakan Anda adalah...",
+        opts: [
+          "Membiarkannya agar atasan sendiri yang menegur.",
+          "Mengajaknya berdiskusi empat mata untuk mengetahui kendalanya dan membantu membagi jadwal kerja.",
+          "Mengerjakan seluruh bagiannya diam-diam tanpa memberi tahu.",
+          "Mengeluh di grup kantor agar ia merasa malu.",
+          "Meminta atasan memindahkan rekan tersebut ke divisi lain."
+        ],
+        scores: [2, 5, 3, 1, 1],
+        exp: "Opsi B (skor 5) menunjukkan Jejaring Kerja dan komunikasi asertif yang membangun tanpa mempermalukan rekan."
+      },
+      {
+        q: "Anda dimutasi ke daerah dengan adat istiadat dan bahasa daerah yang sangat berbeda dari tempat asal Anda. Sikap Anda adalah...",
+        opts: [
+          "Tetap menggunakan kebiasaan daerah asal karena sudah nyaman.",
+          "Mempelajari adat dan bahasa setempat secara bertahap serta bergaul dengan warga lokal.",
+          "Hanya bergaul dengan sesama perantau dari daerah asal.",
+          "Menghindari acara adat setempat karena takut salah.",
+          "Mengusulkan agar lingkungan kantor menyeragamkan budaya nasional saja."
+        ],
+        scores: [2, 5, 1, 2, 1],
+        exp: "Opsi B (skor 5) mencerminkan aspek Sosial Budaya: adaptif, toleran, dan menghargai kearifan lokal."
+      },
+      {
+        q: "Di grup WhatsApp keluarga besar, ada kerabat yang membagikan artikel provokatif bernuansa intoleransi dan mengajak memboikot kelompok tertentu. Sikap Anda adalah...",
+        opts: [
+          "Langsung keluar dari grup tanpa berkomentar.",
+          "Ikut membenarkan agar tidak dianggap berbeda.",
+          "Tetap tenang, memverifikasi fakta artikel tersebut, lalu meluruskan informasi dengan data valid secara santun.",
+          "Memarahi kerabat tersebut di grup dengan kata-kata keras.",
+          "Mengirim balik artikel yang sama ke grup kantor untuk berdiskusi."
+        ],
+        scores: [2, 1, 5, 2, 1],
+        exp: "Opsi C (skor 5) adalah ciri Antiradikalisme: kritis, tabayyun (cek fakta), edukatif, dan menjaga harmoni."
+      },
+      {
+        q: "Saat jam kerja sedang padat melayani masyarakat, sahabat lama Anda datang ke kantor dan meminta berkasnya didahulukan tanpa antre. Sikap Anda adalah...",
+        opts: [
+          "Mendahulukannya karena tidak enak dengan sahabat lama.",
+          "Menolak dengan halus, menjelaskan aturan antrean yang berlaku adil bagi semua, dan mengajaknya bertemu setelah jam kerja.",
+          "Meminta rekan lain yang melayani agar Anda tidak terlibat.",
+          "Menerima berkasnya lalu memprosesnya diam-diam di belakang.",
+          "Memarahinya di depan umum agar memberi contoh."
+        ],
+        scores: [1, 5, 2, 1, 3],
+        exp: "Opsi B (skor 5) menegakkan Profesionalisme dan keadilan Pelayanan Publik sesuai SOP tanpa bersikap kasar."
+      },
+      {
+        q: "Instansi Anda mewajibkan penggunaan sistem arsip cloud baru, tetapi banyak pegawai senior kesulitan mengoperasikannya. Sikap Anda sebagai pegawai yang lebih paham teknologi adalah...",
+        opts: [
+          "Fokus pada pekerjaan sendiri karena bukan tugas resmi Anda mengajari mereka.",
+          "Mempelajari sistem baru dengan cepat lalu membuat panduan singkat dan menawarkan bantuan kepada pegawai senior.",
+          "Mengeluh ke bagian IT karena sistem terlalu rumit.",
+          "Membiarkan pegawai senior tetap memakai cara manual.",
+          "Mengajari mereka hanya jika mendapat surat tugas dan honor tambahan."
+        ],
+        scores: [2, 5, 1, 1, 2],
+        exp: "Opsi B (skor 5) memadukan adaptasi TIK dengan kolaborasi Jejaring Kerja."
+      },
+      {
+        q: "Anda tidak sengaja melakukan kesalahan input data pada laporan bulanan yang sudah dikirim ke atasan. Tindakan Anda adalah...",
+        opts: [
+          "Diam saja berharap atasan tidak menyadari kesalahannya.",
+          "Segera mengakui kesalahan kepada atasan, mengirimkan revisi data yang benar, dan mengevaluasi agar tidak terulang.",
+          "Menyalahkan sistem komputer yang lambat.",
+          "Menunggu atasan menegur terlebih dahulu baru memperbaiki.",
+          "Meminta rekan kerja menanggung kesalahan bersama."
+        ],
+        scores: [1, 5, 1, 2, 1],
+        exp: "Opsi B (skor 5) menunjukkan tanggung jawab penuh dan Profesionalisme."
+      },
+      {
+        q: "Anda melihat seorang rekan kerja baru sering menyendiri saat jam istirahat karena berbeda latar belakang budaya. Sikap Anda adalah...",
+        opts: [
+          "Membiarkannya karena mungkin ia memang pendiam.",
+          "Menyapa dengan ramah, mengajaknya makan siang bersama, dan memperkenalkannya ke rekan lain.",
+          "Menunggu ia menyapa lebih dulu.",
+          "Membicarakannya dengan rekan lain karena sikapnya dianggap aneh.",
+          "Menasihatinya agar segera menyesuaikan diri."
+        ],
+        scores: [2, 5, 2, 1, 3],
+        exp: "Opsi B (skor 5) menunjukkan kepekaan Sosial Budaya dan inklusivitas di lingkungan kerja."
+      },
+      {
+        q: "Seorang warga datang marah-marah ke loket karena berkas pengajuannya ditolak akibat syarat yang belum lengkap. Sikap Anda adalah...",
+        opts: [
+          "Membalas dengan nada tinggi karena ia tidak membaca pengumuman.",
+          "Mendengarkan keluhannya dengan tenang, meminta maaf atas ketidaknyamanannya, lalu menjelaskan kekurangan syarat secara jelas dan solutif.",
+          "Memanggil satpam untuk langsung mengusirnya.",
+          "Menutup loket sementara sampai ia tenang.",
+          "Menyuruhnya pulang dan mencari tahu sendiri di website."
+        ],
+        scores: [1, 5, 1, 2, 2],
+        exp: "Opsi B (skor 5) adalah standar emas Pelayanan Publik: tenang, empatik, komunikatif, dan solutif."
+      },
+      {
+        q: "Anda menemukan adanya selebaran berisi ajakan paham ekstrem yang menentang ideologi Pancasila diletakkan di ruang tunggu kantor. Tindakan Anda adalah...",
+        opts: [
+          "Membacanya dulu lalu menyimpannya di tas pribadi.",
+          "Membiarkannya karena bukan urusan bagian Anda.",
+          "Segera mengamankan selebaran tersebut dan melaporkannya kepada atasan serta unit keamanan internal.",
+          "Memfoto dan mengunggahnya ke media sosial pribadi agar viral.",
+          "Membuangnya ke tempat sampah tanpa memberi tahu siapa pun."
+        ],
+        scores: [1, 1, 5, 2, 3],
+        exp: "Opsi C (skor 5) mencerminkan kewaspadaan Antiradikalisme dengan langkah prosedural (mengamankan & melapor ke pihak berwenang)."
+      },
+      {
+        q: "Atasan memberikan tugas mendadak dengan tenggat waktu sore ini, padahal Anda sudah berjanji menemani keluarga berbelanja. Sikap Anda adalah...",
+        opts: [
+          "Menolak tugas karena sudah di luar rencana awal.",
+          "Menyelesaikan tugas kantor dengan fokus terlebih dahulu, lalu mengkomunikasikan penundaan agenda pribadi dengan keluarga.",
+          "Mengerjakan tugas asal-asalan agar cepat selesai.",
+          "Menyerahkan tugas tersebut kepada pegawai magang.",
+          "Mengambil cuti mendadak."
+        ],
+        scores: [1, 5, 1, 1, 1],
+        exp: "Opsi B (skor 5) menunjukkan Profesionalisme dan komitmen terhadap tanggung jawab kedinasan."
+      },
+      {
+        q: "Tim Anda harus bekerja sama dengan divisi lain yang memiliki gaya kerja berbeda dan sering terjadi miskomunikasi. Langkah terbaik Anda adalah... (Jejaring Kerja)",
+        opts: [
+          "Mengusulkan pertemuan koordinasi singkat untuk menyamakan persepsi, pembagian peran, dan kanal komunikasi bersama.",
+          "Meminta atasan memisahkan proyek agar tidak perlu bekerja sama.",
+          "Bekerja sesuai cara divisi sendiri tanpa peduli divisi lain.",
+          "Menunggu divisi lain mengubah gaya kerjanya.",
+          "Melaporkan divisi lain karena dianggap tidak kompeten."
+        ],
+        scores: [5, 1, 2, 2, 1],
+        exp: "Opsi A (skor 5) membangun Jejaring Kerja dan kolaborasi lintas unit secara konstruktif."
+      },
+      {
+        q: "Sebuah gedung layanan publik baru direnovasi, tetapi akses jalan bagi pengguna kursi roda terhalang pot tanaman besar. Anda bekerja di bagian umum. Tindakan Anda adalah... (Sosial Budaya)",
+        opts: [
+          "Meminta petugas keamanan memindahkan pot tanaman sementara saat ada pengunjung disabilitas datang.",
+          "Segera berkoordinasi memindahkan pot tanaman ke sisi lain agar jalur aksesibilitas disabilitas terbuka penuh.",
+          "Memasang papan petunjuk arah menuju pintu samping yang bisa dilalui kursi roda.",
+          "Melaporkan temuan tersebut dalam rapat evaluasi bulanan gedung.",
+          "Menunggu instruksi kepala bagian umum sebelum mengubah tata letak pot."
+        ],
+        scores: [3, 5, 4, 2, 2],
+        exp: "Opsi B (skor 5) menunjukkan kepekaan Sosial Budaya dan inklusivitas disabilitas secara langsung dan permanen."
+      },
+      {
+        q: "Sebuah pesan berantai di grup kerja mengabarkan adanya kebijakan tunjangan baru dan meminta pegawai mengisi data NIP melalui tautan tidak resmi. Sikap Anda adalah... (TIK)",
+        opts: [
+          "Mengisi tautan tersebut lebih dulu untuk memastikan kebenaran isinya.",
+          "Menyebarkan pesan ke rekan terdekat agar mereka ikut mengecek.",
+          "Tidak mengklik tautan, mengecek kebenaran info ke portal resmi kepegawaian, dan mengingatkan grup agar waspada phishing.",
+          "Mengabaikan pesan tanpa berkomentar karena bukan tanggung jawab Anda.",
+          "Menghapus pesan dari ponsel pribadi agar memori tetap aman."
+        ],
+        scores: [1, 1, 5, 3, 2],
+        exp: "Opsi C (skor 5) mencerminkan literasi dan keamanan digital (TIK): verifikasi ke sumber resmi dan lindungi rekan dari phishing."
+      }
+    ];
+
+    // =========================================================================
+    // 3. BUILD LATIHAN (1..10) & TRYOUT (110 SOAL)
+    // =========================================================================
+    function buildLatihanSet(num) {
+      // 5 TWK + 5 TIU + 5 TKP = 15 soal, deterministic per latihan 1..10
+      const twk = shuffleWithSeed(TWK_BANK, 1000 + num * 17).slice(0, 5).map(item => ({ ...item, cat: 'TWK' }));
+      const verbal = shuffleWithSeed(TIU_VERBAL_BANK, 2000 + num * 23).slice(0, 1).map(item => ({ ...item, cat: 'TIU' }));
+      const figural = { ...makeFiguralQuestion(num), cat: 'TIU' };
+      const num1 = { ...generateNumerikQuestion(num * 12 + (num % 2)), cat: 'TIU' }; // Aritmatika / Geometri (Un, Sn)
+      const num2 = { ...generateNumerikQuestion(num * 12 + 8 + (num % 4)), cat: 'TIU' }; // Estimasi / Operasi Setara / Kecukupan Data / Pola Kotak
+      const num3 = { ...generateNumerikQuestion(num * 12 + 2 + (num % 6)), cat: 'TIU' }; // Deret / Diskon / Pekerja / Himpunan / Stat / P vs Q
+      const tiu = [verbal[0], num1, num2, num3, figural];
+      const tkp = shuffleWithSeed(TKP_BANK, 3000 + num * 31).slice(0, 5).map(item => ({ ...item, cat: 'TKP' }));
+      return [...twk, ...tiu, ...tkp];
+    }
+
+    function buildTryoutSet(toId = 1) {
+      // Blueprint 5 Paket Tryout berbeda (sesuai SKD CASN 2026-2027):
+      // 1) TWK (30 soal): 25 studi kasus + 5 Bahasa Indonesia (EYD paragraf #26-30)
+      const twkCore = shuffleWithSeed(TWK_BANK.filter(x => x.sub !== 'bindo'), 9000 + toId * 131).slice(0, 25);
+      const twkBindo = shuffleWithSeed(TWK_BANK.filter(x => x.sub === 'bindo'), 9100 + toId * 59).slice(0, 5);
+      const twk = [...twkCore, ...twkBindo].map(item => ({ ...item, cat: 'TWK' }));
+
+      // 2) TIU (35 soal): 7 Verbal + 19 Numerik dinamis (seed unik per paket) + 9 Figural
+      const verbal = shuffleWithSeed(TIU_VERBAL_BANK, 9200 + toId * 173).slice(0, 7).map(item => ({ ...item, cat: 'TIU' }));
+      const numerik = [];
+      for (let i = 0; i < 19; i++) {
+        numerik.push({ ...generateNumerikQuestion(toId * 1000 + i * 7 + (i % 12)), cat: 'TIU' });
+      }
+      const figural = [];
+      for (let i = 0; i < 9; i++) {
+        figural.push({ ...makeFiguralQuestion(i + toId * 2), cat: 'TIU' });
+      }
+      const tiu = [...verbal, ...numerik, ...figural];
+
+      // 3) TKP (45 soal): urutan & kombinasi berbeda tiap paket Tryout
+      const expandedTkp = [];
+      while (expandedTkp.length < 45) {
+        const batch = shuffleWithSeed(TKP_BANK, 7000 + toId * 211 + expandedTkp.length);
+        for (const item of batch) {
+          if (expandedTkp.length < 45) expandedTkp.push({ ...item, cat: 'TKP' });
+        }
+      }
+
+      return [...twk, ...tiu, ...expandedTkp];
+    }
+
+    // =========================================================================
+    // 4. SOAL LOBBY, CAT RUNNER, TIMER & SCORING
+    // =========================================================================
+    const pickLatihan = document.getElementById('pickLatihan');
+    const pickTryout = document.getElementById('pickTryout');
+    const panelLatihan = document.getElementById('panelLatihan');
+    const panelTryout = document.getElementById('panelTryout');
+    const latihanGrid = document.getElementById('latihanGrid');
+    const tryoutGrid = document.getElementById('tryoutGrid');
+    const soalLobby = document.getElementById('soalLobby');
+    const catRunner = document.getElementById('catRunner');
+    const catResult = document.getElementById('catResult');
+
+    pickLatihan.addEventListener('click', () => {
+      pickLatihan.classList.add('active');
+      pickTryout.classList.remove('active');
+      panelLatihan.classList.remove('hidden');
+      panelTryout.classList.add('hidden');
+    });
+
+    pickTryout.addEventListener('click', () => {
+      pickTryout.classList.add('active');
+      pickLatihan.classList.remove('active');
+      panelTryout.classList.remove('hidden');
+      panelLatihan.classList.add('hidden');
+    });
+
+    function renderLatihanGrid() {
+      const history = JSON.parse(localStorage.getItem('skd_latihan_scores') || '{}');
+      latihanGrid.innerHTML = '';
+      for (let i = 1; i <= 10; i++) {
+        const btn = document.createElement('button');
+        btn.className = 'latihan-btn';
+        const prev = history[i] ? `<span class="score-tag">Skor terakhir: ${history[i]} / 75</span>` : '';
+        btn.innerHTML = `
+          <div class="title">Latihan ${i}</div>
+          <div class="meta">5 TWK • 5 TIU • 5 TKP (15 Soal)</div>
+          ${prev}
+        `;
+        btn.addEventListener('click', () => startSession('latihan', i));
+        latihanGrid.appendChild(btn);
+      }
+
+      const toHistory = JSON.parse(localStorage.getItem('skd_tryout_scores') || '{}');
+      const toThemes = [
+        "Kebijakan Publik & Analitis",
+        "Bela Negara Siber & Kuantitatif",
+        "Integritas & Kecukupan Data",
+        "EYD Paragraf & Figural Matriks",
+        "Simulasi HOTS Campuran"
+      ];
+      tryoutGrid.innerHTML = '';
+      for (let i = 1; i <= 5; i++) {
+        const btn = document.createElement('button');
+        btn.className = 'latihan-btn';
+        const prev = toHistory[i] ? `<span class="score-tag">Skor: ${toHistory[i]}</span>` : '';
+        btn.innerHTML = `
+          <div class="title">Tryout ${i}</div>
+          <div class="meta">110 Soal • 100 Menit<br />${toThemes[i - 1]}</div>
+          ${prev}
+        `;
+        btn.addEventListener('click', () => startSession('tryout', i));
+        tryoutGrid.appendChild(btn);
+      }
+    }
+    renderLatihanGrid();
+
+    // Active session state
+    let session = {
+      mode: 'latihan',
+      id: 1,
+      questions: [],
+      answers: [],
+      flagged: [],
+      currentIdx: 0,
+      timerSeconds: 0,
+      intervalId: null,
+      startedAt: 0
+    };
+
+    const timerBox = document.getElementById('timerBox');
+    const catTitle = document.getElementById('catTitle');
+    const catSub = document.getElementById('catSub');
+    const qBadge = document.getElementById('qBadge');
+    const qNumLabel = document.getElementById('qNumLabel');
+    const qText = document.getElementById('qText');
+    const qSvgWrap = document.getElementById('qSvgWrap');
+    const qOptions = document.getElementById('qOptions');
+    const navGrid = document.getElementById('navGrid');
+    const answeredCount = document.getElementById('answeredCount');
+    const flagBtn = document.getElementById('flagBtn');
+
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60);
+      const s = sec % 60;
+      return `${String(m).padStart(2, '0')}:${String(s).padStart(2, '0')}`;
+    }
+
+    function startSession(mode, id = 1) {
+      clearInterval(session.intervalId);
+      const questions = mode === 'latihan' ? buildLatihanSet(id) : buildTryoutSet(id);
+      session = {
+        mode,
+        id,
+        questions,
+        answers: new Array(questions.length).fill(null),
+        flagged: new Array(questions.length).fill(false),
+        currentIdx: 0,
+        timerSeconds: mode === 'tryout' ? 100 * 60 : 0,
+        intervalId: null,
+        startedAt: Date.now()
+      };
+
+      soalLobby.classList.add('hidden');
+      catResult.classList.add('hidden');
+      catRunner.classList.remove('hidden');
+
+      catTitle.textContent = mode === 'latihan' ? `Latihan ${id}` : `Tryout ${id} — CAT SKD 2026`;
+      catSub.textContent = mode === 'latihan'
+        ? '15 Soal (5 TWK, 5 TIU, 5 TKP) • Pembahasan di akhir'
+        : '110 Soal (30 TWK, 35 TIU, 45 TKP) • Waktu 100 Menit';
+
+      if (mode === 'tryout') {
+        timerBox.classList.remove('hidden');
+        timerBox.classList.remove('warn');
+        timerBox.textContent = formatTime(session.timerSeconds);
+        session.intervalId = setInterval(() => {
+          session.timerSeconds--;
+          timerBox.textContent = formatTime(Math.max(0, session.timerSeconds));
+          if (session.timerSeconds <= 300) timerBox.classList.add('warn');
+          if (session.timerSeconds <= 0) {
+            clearInterval(session.intervalId);
+            finishSession(true);
+          }
+        }, 1000);
+      } else {
+        timerBox.classList.add('hidden');
+      }
+
+      renderNavGrid();
+      renderQuestion();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function renderNavGrid() {
+      navGrid.innerHTML = '';
+      let answered = 0;
+      session.questions.forEach((_, idx) => {
+        if (session.answers[idx] !== null) answered++;
+        const btn = document.createElement('button');
+        btn.className = 'num-btn';
+        if (idx === session.currentIdx) btn.classList.add('current');
+        if (session.flagged[idx]) btn.classList.add('flagged');
+        else if (session.answers[idx] !== null) btn.classList.add('answered');
+        btn.textContent = idx + 1;
+        btn.addEventListener('click', () => {
+          session.currentIdx = idx;
+          renderQuestion();
+          renderNavGrid();
+        });
+        navGrid.appendChild(btn);
+      });
+      answeredCount.textContent = `${answered}/${session.questions.length} dijawab`;
+    }
+
+    function renderQuestion() {
+      const idx = session.currentIdx;
+      const item = session.questions[idx];
+      qBadge.textContent = item.cat;
+      qBadge.className = `pill pill-${item.cat.toLowerCase()}`;
+      qNumLabel.textContent = `Soal ${idx + 1} / ${session.questions.length}`;
+      qText.textContent = item.q;
+
+      if (item.svg) {
+        qSvgWrap.innerHTML = item.svg;
+        qSvgWrap.classList.remove('hidden');
+      } else {
+        qSvgWrap.innerHTML = '';
+        qSvgWrap.classList.add('hidden');
+      }
+
+      flagBtn.textContent = session.flagged[idx] ? '🚩 Ditandai Ragu' : '🚩 Tandai Ragu-ragu';
+
+      const letters = ['A', 'B', 'C', 'D', 'E'];
+      qOptions.innerHTML = '';
+      item.opts.forEach((optText, oIdx) => {
+        const btn = document.createElement('button');
+        btn.className = 'opt-btn';
+        if (session.answers[idx] === oIdx) btn.classList.add('selected');
+        btn.innerHTML = `<span class="opt-letter">${letters[oIdx]}</span><span>${optText}</span>`;
+        btn.addEventListener('click', () => {
+          session.answers[idx] = oIdx;
+          renderQuestion();
+          renderNavGrid();
+        });
+        qOptions.appendChild(btn);
+      });
+
+      document.getElementById('prevQBtn').disabled = idx === 0;
+      document.getElementById('nextQBtn').textContent = idx === session.questions.length - 1 ? 'Selesai ✓' : 'Selanjutnya →';
+    }
+
+    document.getElementById('prevQBtn').addEventListener('click', () => {
+      if (session.currentIdx > 0) { session.currentIdx--; renderQuestion(); renderNavGrid(); }
+    });
+    document.getElementById('nextQBtn').addEventListener('click', () => {
+      if (session.currentIdx < session.questions.length - 1) {
+        session.currentIdx++; renderQuestion(); renderNavGrid();
+      } else {
+        confirmSubmit();
+      }
+    });
+    flagBtn.addEventListener('click', () => {
+      session.flagged[session.currentIdx] = !session.flagged[session.currentIdx];
+      renderQuestion();
+      renderNavGrid();
+    });
+    document.getElementById('exitCatBtn').addEventListener('click', () => {
+      if (confirm('Yakin keluar? Progres sesi ini tidak akan disimpan.')) {
+        clearInterval(session.intervalId);
+        catRunner.classList.add('hidden');
+        soalLobby.classList.remove('hidden');
+      }
+    });
+
+    function confirmSubmit() {
+      const unanswered = session.answers.filter(a => a === null).length;
+      const msg = unanswered > 0
+        ? `Masih ada ${unanswered} soal belum dijawab. Yakin ingin mengumpulkan sekarang?`
+        : 'Semua soal sudah dijawab. Kumpulkan dan lihat nilai & pembahasan?';
+      if (confirm(msg)) finishSession(false);
+    }
+    document.getElementById('submitCatBtn').addEventListener('click', confirmSubmit);
+
+    // =========================================================================
+    // 5. SCORING & PEMBAHASAN
+    // =========================================================================
+    function finishSession(autoTimeout) {
+      clearInterval(session.intervalId);
+      const elapsedSec = Math.round((Date.now() - session.startedAt) / 1000);
+
+      let twk = 0, tiu = 0, tkp = 0;
+      let twkMax = 0, tiuMax = 0, tkpMax = 0;
+
+      session.questions.forEach((item, idx) => {
+        const userAns = session.answers[idx];
+        if (item.cat === 'TWK') {
+          twkMax += 5;
+          if (userAns === item.ans) twk += 5;
+        } else if (item.cat === 'TIU') {
+          tiuMax += 5;
+          if (userAns === item.ans) tiu += 5;
+        } else {
+          tkpMax += 5;
+          if (userAns !== null) tkp += item.scores[userAns];
+        }
+      });
+
+      const total = twk + tiu + tkp;
+      const totalMax = twkMax + tiuMax + tkpMax;
+
+      if (session.mode === 'latihan') {
+        const hist = JSON.parse(localStorage.getItem('skd_latihan_scores') || '{}');
+        hist[session.id] = total;
+        localStorage.setItem('skd_latihan_scores', JSON.stringify(hist));
+      } else {
+        const toHist = JSON.parse(localStorage.getItem('skd_tryout_scores') || '{}');
+        toHist[session.id] = `${total}/550`;
+        localStorage.setItem('skd_tryout_scores', JSON.stringify(toHist));
+      }
+      renderLatihanGrid();
+
+      catRunner.classList.add('hidden');
+      catResult.classList.remove('hidden');
+
+      document.getElementById('resModeBadge').textContent = session.mode === 'latihan' ? `Latihan ${session.id}` : `Tryout ${session.id} — CAT SKD 2026`;
+      document.getElementById('resTitle').textContent = autoTimeout ? 'Waktu Habis — Hasil Ujian' : 'Hasil & Pembahasan Lengkap';
+      document.getElementById('resTimeInfo').textContent = `Waktu pengerjaan: ${Math.floor(elapsedSec / 60)} menit ${elapsedSec % 60} detik`;
+
+      const scoreCards = document.getElementById('scoreCards');
+      if (session.mode === 'tryout') {
+        const passTwk = twk >= 65, passTiu = tiu >= 80, passTkp = tkp >= 166;
+        const passAll = passTwk && passTiu && passTkp;
+        scoreCards.innerHTML = `
+          <div class="score-card"><div class="stat-label">TWK (PG 65)</div><div class="stat-val" style="color:var(--twk)">${twk} <span class="stat-sub">/ 150</span></div><div class="stat-sub">${passTwk ? '✅ Memenuhi PG' : '❌ Di bawah PG'}</div></div>
+          <div class="score-card"><div class="stat-label">TIU (PG 80)</div><div class="stat-val" style="color:var(--tiu)">${tiu} <span class="stat-sub">/ 175</span></div><div class="stat-sub">${passTiu ? '✅ Memenuhi PG' : '❌ Di bawah PG'}</div></div>
+          <div class="score-card"><div class="stat-label">TKP (PG 166)</div><div class="stat-val" style="color:var(--tkp)">${tkp} <span class="stat-sub">/ 225</span></div><div class="stat-sub">${passTkp ? '✅ Memenuhi PG' : '❌ Di bawah PG'}</div></div>
+          <div class="score-card"><div class="stat-label">Total Skor</div><div class="stat-val">${total} <span class="stat-sub">/ 550</span></div><div class="stat-sub">${passAll ? '🏆 LULUS AMBANG BATAS' : '⚠️ BELUM LULUS PG'}</div></div>
+        `;
+        document.getElementById('resVerdict').innerHTML = passAll
+          ? `<div class="trick tiu">🎉 <strong>Selamat!</strong> Ketiga subtes memenuhi Passing Grade Formasi Umum (KepmenPANRB 674/2026). Cek pembahasan di bawah untuk mendongkrak skor ke 400+.</div>`
+          : `<div class="trick danger">📌 <strong>Evaluasi:</strong> Kamu harus memenuhi ketiga ambang batas sekaligus (TWK ≥ 65, TIU ≥ 80, TKP ≥ 166). Pelajari pembahasan soal yang salah di bawah ini!</div>`;
+      } else {
+        scoreCards.innerHTML = `
+          <div class="score-card"><div class="stat-label">TWK</div><div class="stat-val" style="color:var(--twk)">${twk} <span class="stat-sub">/ ${twkMax}</span></div></div>
+          <div class="score-card"><div class="stat-label">TIU</div><div class="stat-val" style="color:var(--tiu)">${tiu} <span class="stat-sub">/ ${tiuMax}</span></div></div>
+          <div class="score-card"><div class="stat-label">TKP</div><div class="stat-val" style="color:var(--tkp)">${tkp} <span class="stat-sub">/ ${tkpMax}</span></div></div>
+          <div class="score-card"><div class="stat-label">Total Latihan</div><div class="stat-val">${total} <span class="stat-sub">/ ${totalMax}</span></div></div>
+        `;
+        document.getElementById('resVerdict').innerHTML = '';
+      }
+
+      renderReviewList('all');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function renderReviewList(filter) {
+      const list = document.getElementById('reviewList');
+      const letters = ['A', 'B', 'C', 'D', 'E'];
+      list.innerHTML = '';
+
+      session.questions.forEach((item, idx) => {
+        const userAns = session.answers[idx];
+        let isCorrect = false;
+        let isSubOptimal = false;
+        if (item.cat === 'TKP') {
+          const score = userAns !== null ? item.scores[userAns] : 0;
+          isSubOptimal = score < 5;
+        } else {
+          isCorrect = userAns === item.ans;
+          isSubOptimal = !isCorrect;
+        }
+
+        if (filter === 'TWK' || filter === 'TIU' || filter === 'TKP') {
+          if (item.cat !== filter) return;
+        } else if (filter === 'wrong') {
+          if (!isSubOptimal) return;
+        }
+
+        const div = document.createElement('div');
+        div.className = `review-item ${item.cat === 'TKP' ? 'tkp-rev' : (isCorrect ? 'correct' : 'wrong')}`;
+
+        let statusTag = '';
+        let answerInfo = '';
+        if (item.cat === 'TKP') {
+          const score = userAns !== null ? item.scores[userAns] : 0;
+          const bestIdx = item.scores.indexOf(5);
+          statusTag = `<span class="pill pill-tkp">Skor Anda: ${score}/5</span>`;
+          answerInfo = `
+            <div><strong>Jawaban Anda:</strong> ${userAns !== null ? `${letters[userAns]}. ${item.opts[userAns]} (Poin ${score})` : '<em>Tidak dijawab (0)</em>'}</div>
+            <div style="color:var(--tiu); margin-top:4px;"><strong>Opsi Terbaik (Poin 5):</strong> ${letters[bestIdx]}. ${item.opts[bestIdx]}</div>
+            <div style="font-size:12px; color:var(--text-muted); margin-top:4px;">Bobot semua opsi: ${item.scores.map((s, i) => `${letters[i]}=${s}`).join(' | ')}</div>
+          `;
+        } else {
+          statusTag = isCorrect
+            ? `<span class="pill pill-tiu">Benar (+5)</span>`
+            : `<span class="pill pill-danger">Salah / Kosong (0)</span>`;
+          answerInfo = `
+            <div><strong>Jawaban Anda:</strong> ${userAns !== null ? `${letters[userAns]}. ${item.opts[userAns]}` : '<em>Tidak dijawab</em>'}</div>
+            <div style="color:var(--tiu); margin-top:4px;"><strong>Kunci Jawaban:</strong> ${letters[item.ans]}. ${item.opts[item.ans]}</div>
+          `;
+        }
+
+        div.innerHTML = `
+          <div class="q-meta">
+            <div><span class="pill pill-${item.cat.toLowerCase()}">${item.cat}</span> <strong>No. ${idx + 1}</strong></div>
+            ${statusTag}
+          </div>
+          <div style="margin-bottom:10px; font-weight:500;">${item.q}</div>
+          ${item.svg ? `<div class="q-svg-wrap">${item.svg}</div>` : ''}
+          ${answerInfo}
+          <div class="pembahasan-box"><strong>Pembahasan:</strong> ${item.exp}</div>
+        `;
+        list.appendChild(div);
+      });
+    }
+
+    document.querySelectorAll('#reviewTabs .tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        document.querySelectorAll('#reviewTabs .tab').forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        renderReviewList(tab.dataset.rev);
+      });
+    });
+
+    document.getElementById('backToLobbyBtn').addEventListener('click', () => {
+      catResult.classList.add('hidden');
+      soalLobby.classList.remove('hidden');
+    });
+    document.getElementById('retryBtn').addEventListener('click', () => {
+      startSession(session.mode, session.id);
+    });
+  </script>
+</body>
+</html>
